@@ -21,7 +21,6 @@ import { TopicBreadcrumb } from '@/components/blog/TopicBreadcrumb';
 import { SignupCTA } from '@/components/blog/SignupCTA';
 import { ArticleSidebar } from '@/components/blog/ArticleSidebar';
 import { ContentUpgradeCard } from '@/components/blog/ContentUpgradeCard';
-import { InArticleAd, splitAfterArticleParagraphs } from '@/components/blog/InArticleAd';
 import { StickyBlogCTA } from '@/components/blog/StickyBlogCTA';
 
 import { PillarPageLayout } from '@/components/blog/PillarPageLayout';
@@ -84,11 +83,11 @@ const BlogPost = () => {
     return linkGlossaryTermsInText(html, glossaryTerms);
   }, [post, urlLang]);
 
-  // Mark the shared ad position after approximately two paragraphs, then split
-  // around the 2nd <h2> for the existing ContentUpgradeCard placement.
+  // Split content around the 2nd <h2> so the ContentUpgradeCard renders after
+  // the first section. No ad slot is injected into the article body — see the
+  // comment above ArticleContent().
   const { beforeUpgrade, afterUpgrade } = useMemo(() => {
-    const { beforeAd, afterAd } = splitAfterArticleParagraphs(enhancedContent);
-    const html = `${beforeAd}<!-- IN_ARTICLE_AD_SLOT -->${afterAd}`;
+    const html = enhancedContent;
     const h2Regex = /<h2\b[^>]*>/gi;
     const positions: number[] = [];
     let m: RegExpExecArray | null;
@@ -97,11 +96,6 @@ const BlogPost = () => {
     const cut = positions[1];
     return { beforeUpgrade: html.slice(0, cut), afterUpgrade: html.slice(cut) };
   }, [enhancedContent]);
-
-  const { beforeAd, afterAd } = useMemo(
-    () => splitAfterArticleParagraphs(beforeUpgrade),
-    [beforeUpgrade],
-  );
 
   // Inline-CTA click tracking via event delegation (both primary + soft)
   const { trackEvent } = useContentAnalytics(post?.slug, post ? getPostClusterInfo(post.slug).pillar?.id : undefined);
@@ -211,26 +205,18 @@ const BlogPost = () => {
   // Determine if this is a pillar page that should use special layout
   const isPillarPage = post.pillarContent && pillar;
 
-  const renderArticleHtml = (html: string) => {
-    const adMarker = '<!-- IN_ARTICLE_AD_SLOT -->';
-    const markerIndex = html.indexOf(adMarker);
-    if (markerIndex < 0) {
-      return <div className="prose prose-lg dark:prose-invert max-w-none" dangerouslySetInnerHTML={{ __html: html }} />;
-    }
-
-    return (
-      <>
-        <div className="prose prose-lg dark:prose-invert max-w-none" dangerouslySetInnerHTML={{ __html: html.slice(0, markerIndex) }} />
-        <InArticleAd />
-        <div className="prose prose-lg dark:prose-invert max-w-none" dangerouslySetInnerHTML={{ __html: html.slice(markerIndex + adMarker.length) }} />
-      </>
-    );
-  };
-
-  // Common article content is shared by regular and pillar pages.
+  // Article body renders as plain prose — deliberately no AdSense unit inside
+  // article content. The site was demoted by the Sep 2026 spam update and then
+  // the 10 Nov / 24 Nov 2026 core updates. The in-article ad injection added on
+  // 2026-11-06 (commit c6b8597) put a unit after the 2nd paragraph of all ~427
+  // articles, four days before the first of those core updates. Keep ads off
+  // article bodies until the quality recovery is measured.
   const ArticleContent = () => (
     <>
-      {renderArticleHtml(beforeUpgrade)}
+      <div
+        className="prose prose-lg dark:prose-invert max-w-none"
+        dangerouslySetInnerHTML={{ __html: beforeUpgrade }}
+      />
 
       <ContentUpgradeCard
         pillarId={pillar?.id}
@@ -240,7 +226,12 @@ const BlogPost = () => {
       />
 
 
-      {afterUpgrade && renderArticleHtml(afterUpgrade)}
+      {afterUpgrade && (
+        <div
+          className="prose prose-lg dark:prose-invert max-w-none"
+          dangerouslySetInnerHTML={{ __html: afterUpgrade }}
+        />
+      )}
 
       {/* End-of-article dual CTA (signup + soft download fallback) */}
       <SignupCTA

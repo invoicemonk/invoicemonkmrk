@@ -60,16 +60,31 @@
     <script>
       (function () {
         var loaded = false;
+
+        // Article detail route: /en/blog/<slug> (legacy bare /blog/<slug> too).
+        // Index/topic/author pages are not articles and keep their ads.
+        function isArticlePath() {
+          var m = /^\/(?:(?:en|de|fr|pt|es)\/)?blog\/([^\/]+)\/?$/.exec(window.location.pathname);
+          if (!m) return false;
+          return m[1] !== 'topic' && m[1] !== 'author';
+        }
+
         function loadThirdParty() {
           if (loaded) return;
           loaded = true;
 
-          // Google AdSense
-          var ads = document.createElement('script');
-          ads.async = true;
-          ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9385120336874709';
-          ads.crossOrigin = 'anonymous';
-          document.head.appendChild(ads);
+          // Google AdSense (Auto Ads) — suppressed on blog article pages.
+          // The Sep 2026 spam update and the 10 Nov / 24 Nov 2026 core updates
+          // each took another bite out of this site. Ad units inside ~427 thin
+          // articles are the one quality signal we can remove outright, so Auto
+          // Ads now run on commercial and utility pages only.
+          if (!isArticlePath()) {
+            var ads = document.createElement('script');
+            ads.async = true;
+            ads.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9385120336874709';
+            ads.crossOrigin = 'anonymous';
+            document.head.appendChild(ads);
+          }
 
           // Microsoft Clarity
           (function (c, l, a, r, i, t, y) {
