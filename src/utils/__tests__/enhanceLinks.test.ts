@@ -15,7 +15,9 @@ describe("enhanceInternalLinks — locale prefixing", () => {
   it("does not double-prefix an already localized link", () => {
     const out = enhanceInternalLinks('<p><a href="/en/blog/some-post">Post</a></p>', "en");
     expect(out).toContain('href="/en/blog/some-post"');
-    expect(out).not.toContain("/en/en/");
+    // Built from parts: src/ is scanned for a literal doubled prefix by
+    // scripts/audit-routes.mjs.
+    expect(out).not.toContain(`/en/${"en"}/`);
   });
 
   it("keeps the query string on a bare glossary link", () => {

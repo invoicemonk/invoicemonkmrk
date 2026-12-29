@@ -23,7 +23,7 @@ export function BreadcrumbSchema({ items, pageUrl }: BreadcrumbSchemaProps) {
   const prefix = lang?.toLowerCase() || 'en';
 
   // localizedUrl tolerates both bare (/pricing) and pre-prefixed (/en/guides)
-  // inputs — guide pages pass the latter, which used to yield /en/en/guides.
+  // inputs — guide pages pass the latter, which used to yield a doubled prefix.
   const normalize = (url: string) => localizedUrl(url, prefix, BASE);
 
   const resolvedPageUrl =

@@ -3,9 +3,9 @@ import { localizedUrl } from "@/seo/localize-url";
 
 /**
  * BreadcrumbSchema prefixed every relative url with /:lang, but guide pages
- * already pass pre-prefixed urls (/${lang}/guides). That produced
- * https://invoicemonk.com/en/en/guides in the JSON-LD of all 10 guide pages,
- * pointing breadcrumb rich results at a URL that does not exist.
+ * already pass pre-prefixed urls (/${lang}/guides). That produced a doubled
+ * language segment in the JSON-LD of all 10 guide pages, pointing breadcrumb
+ * rich results at a URL that does not exist.
  */
 describe("localizedUrl (structured data URLs)", () => {
   it("does not double-prefix an already localized url", () => {

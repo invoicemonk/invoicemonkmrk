@@ -1,7 +1,10 @@
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = path.resolve(new URL('..', import.meta.url).pathname);
+// fileURLToPath, not URL.pathname: a checkout path containing a space
+// ("Mac pro") arrives percent-encoded and readdirSync then throws ENOENT.
+const root = path.resolve(fileURLToPath(new URL('..', import.meta.url)));
 const failures = [];
 
 function walk(dir) {

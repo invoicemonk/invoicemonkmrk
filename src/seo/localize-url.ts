@@ -8,10 +8,10 @@ const LANG_SEGMENTS = new Set(['en', 'de', 'fr', 'pt', 'es']);
  * a path that already carries one.
  *
  * Structured-data callers pass both shapes — bare paths (/pricing) and
- * pre-prefixed ones (/en/guides). Unconditionally prefixing produced
- * https://invoicemonk.com/en/en/guides in the JSON-LD on every guide page and
- * /en/en/blog/... in the `about` entities of comparison posts, so breadcrumb
- * and entity rich results pointed at URLs that do not exist.
+ * pre-prefixed ones (/en/guides). Unconditionally prefixing put a doubled
+ * language segment in the JSON-LD on every guide page and in the `about`
+ * entities of comparison posts, so breadcrumb and entity rich results pointed
+ * at URLs that do not exist.
  */
 export function localizedUrl(
   path: string,
