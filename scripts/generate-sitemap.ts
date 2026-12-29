@@ -9,6 +9,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { fileURLToPath } from 'url';
+import { LEGACY_REDIRECTED_BLOG_SLUGS } from '../src/seo/legacy-slugs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -312,17 +313,8 @@ function main() {
   }
   console.log(`🧾 ${eInvAdded} e-invoicing cluster blog posts`);
 
-  // Legacy e-invoicing slugs being 301-redirected to the new *-explained
-  // archetypes — excluded from the sitemap so the new pages own the URL space.
-  const LEGACY_REDIRECTED_BLOG_SLUGS = new Set([
-    'e-invoicing-india-gst-guide',
-    'e-invoicing-malaysia-myinvois-guide',
-    'e-invoicing-saudi-zatca-guide',
-    'e-invoicing-nigeria-firs-guide',
-    'e-invoicing-kenya-etims',
-    // Consolidated into how-to-write-invoice-payment-terms (301, Phase 4).
-    'payment-terms-comparison-net-30-vs-net-15',
-  ]);
+  // Legacy slugs 301-redirected to a newer archetype — shared with the
+  // prerenderer and the RSS generator via src/seo/legacy-slugs.ts.
   // Deliberately noindexed posts (see `noindex: true` in the data files) — they
   // must not be advertised in the sitemap.
   const NOINDEX_BLOG_SLUGS = new Set([

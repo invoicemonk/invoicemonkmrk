@@ -11,6 +11,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { fileURLToPath } from 'url';
+import { LEGACY_REDIRECTED_BLOG_SLUGS } from '../src/seo/legacy-slugs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -22,13 +23,7 @@ const FEED_DESC =
 const FEED_LANG = 'en';
 const MAX_ITEMS = 50;
 
-const LEGACY_REDIRECTED = new Set([
-  'e-invoicing-india-gst-guide',
-  'e-invoicing-malaysia-myinvois-guide',
-  'e-invoicing-saudi-zatca-guide',
-  'e-invoicing-nigeria-firs-guide',
-  'e-invoicing-kenya-etims',
-]);
+// Legacy 301 slugs come from src/seo/legacy-slugs.ts.
 
 interface Item {
   slug: string;
@@ -59,7 +54,7 @@ function scanFile(file: string, items: Item[]) {
   for (const block of postBlocks) {
     const slug = pickValue(block, 'slug');
     if (!slug) continue;
-    if (LEGACY_REDIRECTED.has(slug)) continue;
+    if (LEGACY_REDIRECTED_BLOG_SLUGS.has(slug)) continue;
     const title = pickValue(block, 'title');
     if (!title) continue;
     const lastAudited = pickValue(block, 'lastAudited');

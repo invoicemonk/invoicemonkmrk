@@ -10,6 +10,7 @@
 import * as fs from 'fs';
 import * as path from 'path';
 import { fileURLToPath } from 'url';
+import { LEGACY_REDIRECTED_BLOG_SLUGS } from '../src/seo/legacy-slugs';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -17,14 +18,7 @@ const __dirname = path.dirname(__filename);
 const SITE_URL = 'https://invoicemonk.com';
 
 // Legacy slugs that 301-redirect to newer archetypes — intentionally absent
-// from the sitemap (must match generate-sitemap.ts).
-const LEGACY_REDIRECTED_BLOG_SLUGS = [
-  'e-invoicing-india-gst-guide',
-  'e-invoicing-malaysia-myinvois-guide',
-  'e-invoicing-saudi-zatca-guide',
-  'e-invoicing-nigeria-firs-guide',
-  'e-invoicing-kenya-etims',
-];
+// from the sitemap. The list lives in src/seo/legacy-slugs.ts.
 
 
 function readSitemap(): string {
@@ -90,7 +84,7 @@ function main() {
     .readdirSync(dataDir)
     .filter(f => /^blogPosts.*\.ts$/.test(f) || f === 'countryCompliancePosts.ts');
   const blogSlugs = unique(blogFiles.flatMap(f => extractSlugsFromFile(`../src/data/${f}`)))
-    .filter(s => !LEGACY_REDIRECTED_BLOG_SLUGS.includes(s));
+    .filter(s => !LEGACY_REDIRECTED_BLOG_SLUGS.has(s));
 
   const sitemapBlogSlugs = unique((sitemap.match(/<loc>https:\/\/invoicemonk\.com\/en\/blog\/([^<]+)<\/loc>/g) || [])
     .map(m => { const s = m.match(/\/en\/blog\/([^<]+)/); return s ? s[1] : ''; })

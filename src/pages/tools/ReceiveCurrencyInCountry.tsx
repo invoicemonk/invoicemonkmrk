@@ -13,7 +13,11 @@ import { RelatedTools } from '@/components/tools/RelatedTools';
 
 export default function ReceiveCurrencyInCountry() {
   const { pathname } = useLocation();
-  const match = pathname.match(/receive-([a-z]+)-in-([a-z]+)-cost$/i);
+  // Country segments can be hyphenated (e.g. receive-usd-in-south-africa-cost).
+  // `([a-z]+)` used to reject those, which made `corridor` undefined and the
+  // page fall through to <Navigate> — a no-op during prerender, so the build
+  // emitted an empty, title-less page that was still listed in the sitemap.
+  const match = pathname.match(/receive-([a-z]+)-in-([a-z-]+)-cost$/i);
   const currency = match?.[1];
   const destination = match?.[2];
   const { t } = useTranslation('corridors');

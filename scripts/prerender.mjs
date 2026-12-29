@@ -25,6 +25,29 @@ const ssrEntry = path.join(root, "dist-ssr", "entry-server.js");
 // Hard cap so the build output can never blow past hosting file limits.
 const MAX_PRERENDER_PAGES = Number(process.env.MAX_PRERENDER_PAGES || 5000);
 
+/**
+ * A route that renders <Navigate> (a redirect, e.g. a legacy slug) is a no-op
+ * inside StaticRouter, so `render()` returns an empty document that still looks
+ * like a successful render. That is how two corridor pages shipped with no
+ * title, no canonical and no content while sitting in the sitemap.
+ *
+ * Anything under this many characters of visible text is treated as empty.
+ * The thinnest legitimate page in the build (contact) has ~1,800, so this only
+ * fires on genuinely blank renders.
+ */
+const MIN_CONTENT_CHARS = 200;
+
+function visibleTextLength(html) {
+  return html
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim().length;
+}
+
+function hasNonEmptyTitle(head) {
+  return /<title[^>]*>[^<]*\S[^<]*<\/title>/i.test(head);
+}
+
 function readRoutes() {
   const sitemapPath = path.join(distDir, "sitemap.xml");
   if (!fs.existsSync(sitemapPath)) {
@@ -101,6 +124,7 @@ async function main() {
 
   let ok = 0;
   const failures = [];
+  const emptyPages = [];
 
   for (const route of routes) {
     try {
@@ -108,6 +132,16 @@ async function main() {
       // Render the /en homepage there instead, so the root URL ships real
       // content plus a canonical pointing at /en.
       const { html, head } = render(route === "/" ? "/en" : route);
+
+      const chars = visibleTextLength(html);
+      if (!hasNonEmptyTitle(head) || chars < MIN_CONTENT_CHARS) {
+        emptyPages.push({
+          route,
+          message: !hasNonEmptyTitle(head)
+            ? "no <title> in the rendered head"
+            : `only ${chars} chars of text (minimum ${MIN_CONTENT_CHARS})`,
+        });
+      }
 
       const page = stripFallbackHead(template, head)
         .replace("</head>", `  ${head}\n  </head>`)
@@ -137,6 +171,22 @@ async function main() {
   }
 
   console.log(`[prerender] wrote ${ok}/${routes.length} pages`);
+
+  // Blank pages are a build failure, not a warning: a title-less, content-less
+  // document in dist/ can be served with a 200 and advertised in sitemap.xml.
+  if (emptyPages.length) {
+    console.error(
+      `[prerender] ${emptyPages.length} route(s) rendered empty — build marked as failed:`,
+    );
+    for (const page of emptyPages.slice(0, 40)) {
+      console.error(`  ${page.route}: ${page.message}`);
+    }
+    if (emptyPages.length > 40) {
+      console.error(`  ... and ${emptyPages.length - 40} more`);
+    }
+    process.exitCode = 1;
+  }
+
   if (failures.length) {
     console.warn(`[prerender] ${failures.length} route(s) failed and fall back to the SPA shell:`);
     for (const f of failures.slice(0, 20)) console.warn(`  ${f.route}: ${f.message}`);

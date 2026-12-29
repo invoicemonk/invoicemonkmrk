@@ -36,6 +36,7 @@ import { helpGuides } from '@/data/helpGuides';
 import { authors } from '@/data/authors';
 import { mandates } from '@/data/mandates';
 import { pillars } from '@/data/topicalMap';
+import { LEGACY_REDIRECTED_BLOG_SLUGS } from '@/seo/legacy-slugs';
 
 const LANG = 'en';
 
@@ -59,7 +60,11 @@ export function getContentRoutes(): string[] {
   }
 
   for (const post of blogPosts) {
-    if (post?.slug) routes.add(`/${LANG}/blog/${post.slug}`);
+    // Legacy slugs 301 at the edge and render <Navigate>, which is a no-op in
+    // StaticRouter — prerendering them only writes an empty HTML file.
+    if (post?.slug && !LEGACY_REDIRECTED_BLOG_SLUGS.has(post.slug)) {
+      routes.add(`/${LANG}/blog/${post.slug}`);
+    }
   }
   for (const guide of helpGuides) {
     if (guide?.slug) routes.add(`/${LANG}/help/${guide.slug}`);
