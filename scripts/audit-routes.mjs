@@ -135,6 +135,32 @@ for (const redirect of vercel.redirects) {
   if (redirect.source === redirect.destination) failures.push(`redirect loop: ${redirect.source}`);
 }
 
+// Every legacy URL has to resolve in a single hop, or Googlebot burns two
+// round trips and consolidation crawls. Two shapes are rejected:
+//   - a redirect whose destination is itself a redirect source (a chain)
+//   - an /en/ rule with no bare twin, which leaves /blog/... chaining through
+//     the generic prefix rule before reaching the same destination
+const staticRedirectSources = new Set(
+  vercel.redirects
+    .map((redirect) => redirect.source)
+    .filter((source) => !source.includes(':') && !source.includes('*')),
+);
+for (const redirect of vercel.redirects) {
+  const { source, destination } = redirect;
+  if (!destination) continue;
+  if (staticRedirectSources.has(destination)) {
+    failures.push(`redirect chain: ${source} -> ${destination} is itself a redirect`);
+  }
+  const isStaticEnRule =
+    source.startsWith('/en/') && !source.includes(':') && !source.includes('*');
+  if (isStaticEnRule) {
+    const bare = source.slice('/en'.length);
+    if (bare !== destination && !staticRedirectSources.has(bare)) {
+      failures.push(`legacy redirect has no bare twin: ${bare} (from ${source})`);
+    }
+  }
+}
+
 // The canonical legacy mappings live in TypeScript so middleware and tooling
 // can share them. Ensure every 301 mapping was synchronized into the hosting
 // configuration; otherwise the app's 404 rewrite wins before React can help.

@@ -9,6 +9,26 @@ export type LegacyUrlRule = {
  * Keep specific rules above generic rules so every redirect is single-hop.
  */
 export const LEGACY_URL_RULES: LegacyUrlRule[] = [
+  // GSC's "Blocked by robots.txt" drilldown (2026-12-29) still lists these.
+  // Both forms used to land on an /en/blog/ slug that 404s, so Google followed
+  // the redirect into a dead end. Destinations verified live 200.
+  { source: '/en/blog/cash-vs-accrual-accounting-which-is-right', destination: '/en/blog/cash-vs-accrual-accounting-explained', status: 301 },
+  { source: '/en/blog/payment-terms-net-30-60-90-guide', destination: '/en/blog/how-to-write-invoice-payment-terms', status: 301 },
+  { source: '/en/blog/record-keeping-for-tax-purposes', destination: '/en/blog/business-record-keeping-requirements', status: 301 },
+
+  // These used to point at a slug that is itself a redirect, so every hit took
+  // two hops (bare -> /en/... -> final). Repointed straight at the final URL.
+  { source: '/how-to-become-a-good-graphic-designer', destination: '/en/blog/pricing-your-freelance-services', status: 301 },
+  { source: '/how-to-become-a-good-graphic-designer/:path*', destination: '/en/blog/pricing-your-freelance-services', status: 301 },
+  { source: '/savings-and-investment-on-alat-how-it-works/:path*', destination: '/en/blog/cash-flow-forecasting-for-freelancers', status: 301 },
+  { source: '/lucrative-business-ideas-in-nigeria/:path*', destination: '/en/blog/freelancer-business-guide', status: 301 },
+  { source: '/small-business-marketing-101-a-guide-to-growth/:path*', destination: '/en/blog/client-retention-strategies', status: 301 },
+  { source: '/top-freelance-websites-in-nigeria/:path*', destination: '/en/blog/finding-your-first-freelance-clients', status: 301 },
+  { source: '/compare/best-invoice-software-kenya', destination: '/en/compare/best-invoicing-software-kenya', status: 301 },
+  // Bare form of the parameterised /:lang/compare/best-invoicing-software rule;
+  // without it the bare URL chained through /compare/:path* first.
+  { source: '/compare/best-invoicing-software', destination: '/en/best-invoicing-software', status: 301 },
+
   { source: '/en/receive-currency-in-country', destination: '/en/international-payment-fee-calculator', status: 301 },
   { source: '/en/blog/e-invoicing-mandates-by-country', destination: '/en/guides/e-invoicing-mandates', status: 301 },
   { source: '/en/recurring-billing', destination: '/en/use-cases/recurring-billing', status: 301 },

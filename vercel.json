@@ -1,6 +1,61 @@
 {
   "redirects": [
     {
+      "source": "/en/blog/cash-vs-accrual-accounting-which-is-right",
+      "destination": "/en/blog/cash-vs-accrual-accounting-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/payment-terms-net-30-60-90-guide",
+      "destination": "/en/blog/how-to-write-invoice-payment-terms",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/record-keeping-for-tax-purposes",
+      "destination": "/en/blog/business-record-keeping-requirements",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-become-a-good-graphic-designer",
+      "destination": "/en/blog/pricing-your-freelance-services",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-to-become-a-good-graphic-designer/:path*",
+      "destination": "/en/blog/pricing-your-freelance-services",
+      "statusCode": 301
+    },
+    {
+      "source": "/savings-and-investment-on-alat-how-it-works/:path*",
+      "destination": "/en/blog/cash-flow-forecasting-for-freelancers",
+      "statusCode": 301
+    },
+    {
+      "source": "/lucrative-business-ideas-in-nigeria/:path*",
+      "destination": "/en/blog/freelancer-business-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/small-business-marketing-101-a-guide-to-growth/:path*",
+      "destination": "/en/blog/client-retention-strategies",
+      "statusCode": 301
+    },
+    {
+      "source": "/top-freelance-websites-in-nigeria/:path*",
+      "destination": "/en/blog/finding-your-first-freelance-clients",
+      "statusCode": 301
+    },
+    {
+      "source": "/compare/best-invoice-software-kenya",
+      "destination": "/en/compare/best-invoicing-software-kenya",
+      "statusCode": 301
+    },
+    {
+      "source": "/compare/best-invoicing-software",
+      "destination": "/en/best-invoicing-software",
+      "statusCode": 301
+    },
+    {
       "source": "/en/receive-currency-in-country",
       "destination": "/en/international-payment-fee-calculator",
       "statusCode": 301
@@ -123,6 +178,126 @@
     {
       "source": "/en/receive/:currency/:country",
       "destination": "/en/receive-:currency-in-:country-cost",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/cash-vs-accrual-accounting-which-is-right",
+      "destination": "/en/blog/cash-vs-accrual-accounting-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/payment-terms-net-30-60-90-guide",
+      "destination": "/en/blog/how-to-write-invoice-payment-terms",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/record-keeping-for-tax-purposes",
+      "destination": "/en/blog/business-record-keeping-requirements",
+      "statusCode": 301
+    },
+    {
+      "source": "/receive-currency-in-country",
+      "destination": "/en/international-payment-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/e-invoicing-mandates-by-country",
+      "destination": "/en/guides/e-invoicing-mandates",
+      "statusCode": 301
+    },
+    {
+      "source": "/recurring-billing",
+      "destination": "/en/use-cases/recurring-billing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/best-invoice-software-kenya",
+      "destination": "/en/compare/best-invoicing-software-kenya",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/essential-elements-of-an-invoice",
+      "destination": "/en/blog/5-essential-elements-of-an-invoice-a-guide-for-small-business-owners",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/how-to-invoice-french-clients-freelancer",
+      "destination": "/en/blog/french-invoice-requirements-freelancers",
+      "statusCode": 301
+    },
+    {
+      "source": "/glossary/uuid",
+      "destination": "/en/glossary/myinvois-uuid",
+      "statusCode": 301
+    },
+    {
+      "source": "/tools/international-payment-fee-calculator",
+      "destination": "/en/international-payment-fee-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nigeria-invoice-tin-number",
+      "destination": "/en/blog/nigeria-vat-invoice-requirements",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/sequential-invoice-numbering-eu",
+      "destination": "/en/blog/sequential-invoice-numbering-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/netherlands-vat-invoicing-freelancers",
+      "destination": "/en/blog/dutch-invoice-requirements-freelancers",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelance-finance-guide",
+      "destination": "/en/blog/freelancer-business-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/common-invoicing-mistakes-avoid",
+      "destination": "/en/blog/freelance-payment-mistakes",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/branded-invoice-design-best-practices",
+      "destination": "/en/blog/5-essential-elements-of-an-invoice-a-guide-for-small-business-owners",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-payment-terms-net-30-60-90",
+      "destination": "/en/blog/how-to-write-invoice-payment-terms",
+      "statusCode": 301
+    },
+    {
+      "source": "/guides/e-invoicing-mandates-guide",
+      "destination": "/en/guides/e-invoicing-mandates",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/german-invoice-requirements-freelancers",
+      "destination": "/en/blog/how-to-invoice-german-clients-freelancer",
+      "statusCode": 301
+    },
+    {
+      "source": "/platform",
+      "destination": "/en/invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/multi-currency-invoicing",
+      "destination": "/en/use-cases/multi-currency-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/use-cases-multi-currency-invoicing",
+      "destination": "/en/use-cases/multi-currency-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/multi-currency-accounting-guide",
+      "destination": "/en/blog/multi-currency-accounting-small-business",
       "statusCode": 301
     },
     {
@@ -364,11 +539,6 @@
     {
       "source": "/how-to-create-a-budget-for-your-small-business-tips-and-tools/:path*",
       "destination": "/en/blog/how-to-create-a-budget-for-your-small-business",
-      "permanent": true
-    },
-    {
-      "source": "/how-to-become-a-good-graphic-designer/:path*",
-      "destination": "/en/blog/how-to-become-a-good-graphic-designer",
       "permanent": true
     },
     {
@@ -707,11 +877,6 @@
       "permanent": true
     },
     {
-      "source": "/how-to-become-a-good-graphic-designer",
-      "destination": "/en/blog/how-to-become-a-good-graphic-designer",
-      "permanent": true
-    },
-    {
       "source": "/:lang/blog/invoice-essential-elements-guide",
       "destination": "/:lang/blog/5-essential-elements-of-an-invoice-a-guide-for-small-business-owners",
       "permanent": true
@@ -727,16 +892,6 @@
       "statusCode": 301
     },
     {
-      "source": "/savings-and-investment-on-alat-how-it-works/:path*",
-      "destination": "/en/blog/savings-and-investment-on-alat-how-it-works",
-      "statusCode": 301
-    },
-    {
-      "source": "/lucrative-business-ideas-in-nigeria/:path*",
-      "destination": "/en/blog/top-10-lucrative-business-ideas-with-small-capital",
-      "statusCode": 301
-    },
-    {
       "source": "/invoicemonk-free-online-invoice-accounting-platform-nigeria/:path*",
       "destination": "/en/blog/invoicemonk-free-online-invoice-and-accounting-platform",
       "statusCode": 301
@@ -744,11 +899,6 @@
     {
       "source": "/invoicemonk-template-how-to-create-a-perfect-invoice-template-that-gets-paid-faster/:path*",
       "destination": "/en/blog/invoicemonk-template-how-to-create-a-perfect-invoice-template",
-      "statusCode": 301
-    },
-    {
-      "source": "/small-business-marketing-101-a-guide-to-growth/:path*",
-      "destination": "/en/blog/small-business-marketing-101-a-guide-to-growth",
       "statusCode": 301
     },
     {
@@ -769,11 +919,6 @@
     {
       "source": "/:lang/blog/timely-invoicing-getting-paid-faster",
       "destination": "/:lang/blog/ultimate-guide-getting-paid-faster",
-      "statusCode": 301
-    },
-    {
-      "source": "/top-freelance-websites-in-nigeria/:path*",
-      "destination": "/en/blog/top-10-freelance-websites",
       "statusCode": 301
     },
     {
@@ -1044,11 +1189,6 @@
     {
       "source": "/:lang(en|de|fr|pt|es)/receive/usd/uk",
       "destination": "/:lang/receive-usd-in-uk-cost",
-      "statusCode": 301
-    },
-    {
-      "source": "/compare/best-invoice-software-kenya",
-      "destination": "/en/blog/best-invoice-software-kenya",
       "statusCode": 301
     },
     {
