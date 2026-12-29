@@ -16,6 +16,31 @@ export const LEGACY_URL_RULES: LegacyUrlRule[] = [
   { source: '/en/blog/payment-terms-net-30-60-90-guide', destination: '/en/blog/how-to-write-invoice-payment-terms', status: 301 },
   { source: '/en/blog/record-keeping-for-tax-purposes', destination: '/en/blog/business-record-keeping-requirements', status: 301 },
 
+  // Vercel evaluates redirects top-down and `/blog/:path*` used to sit above
+  // these, so the generic prefix rule won and each of them took two hops. They
+  // are declared here because managed rules are prepended and therefore match
+  // first. Destinations verified live 200.
+  { source: '/blog/top-10-freelance-websites', destination: '/en/blog/finding-your-first-freelance-clients', status: 301 },
+  { source: '/blog/how-to-become-a-good-graphic-designer', destination: '/en/blog/pricing-your-freelance-services', status: 301 },
+  { source: '/blog/small-business-marketing-101-a-guide-to-growth', destination: '/en/blog/client-retention-strategies', status: 301 },
+  { source: '/blog/top-10-lucrative-business-ideas-with-small-capital', destination: '/en/blog/freelancer-business-guide', status: 301 },
+  { source: '/blog/impact-of-fintech-on-business-growth', destination: '/en/blog/mobile-payment-options-for-small-business', status: 301 },
+  { source: '/blog/savings-and-investment-on-alat-how-it-works', destination: '/en/blog/cash-flow-forecasting-for-freelancers', status: 301 },
+  { source: '/blog/diy-small-business-accounting', destination: '/en/blog/small-business-accounting-guide', status: 301 },
+  { source: '/blog/understanding-financial-reports-small-business', destination: '/en/blog/financial-reports-every-business-needs', status: 301 },
+  { source: '/blog/what-is-an-invoice-definition-guide', destination: '/en/blog/what-is-an-invoice-definition', status: 301 },
+  { source: '/blog/the-10-best-personal-finance-blogs-in-the-us-uk-and-canada-that-will-transform-your-money-management', destination: '/en/blog/the-10-best-personal-finance-blogs', status: 301 },
+  { source: '/blog/small-business-accounting-basics', destination: '/en/blog/small-business-accounting-guide', status: 301 },
+  { source: '/blog/small-business-accounting-for-owners', destination: '/en/blog/small-business-accounting-guide', status: 301 },
+  { source: '/blog/the-basics-of-small-business-accounting', destination: '/en/blog/small-business-accounting-guide', status: 301 },
+  { source: '/blog/simple-accounting-for-small-business-beginners', destination: '/en/blog/small-business-accounting-guide', status: 301 },
+  { source: '/blog/payment-terms-comparison-net-30-vs-net-15', destination: '/en/blog/how-to-write-invoice-payment-terms', status: 301 },
+  { source: '/blog/e-invoicing-india-gst-guide', destination: '/en/blog/gst-irn-india-explained', status: 301 },
+  { source: '/blog/e-invoicing-malaysia-myinvois-guide', destination: '/en/blog/myinvois-malaysia-explained', status: 301 },
+  { source: '/blog/e-invoicing-saudi-zatca-guide', destination: '/en/blog/zatca-phase-2-explained', status: 301 },
+  { source: '/blog/e-invoicing-nigeria-firs-guide', destination: '/en/blog/firs-mbs-nigeria-explained', status: 301 },
+  { source: '/blog/e-invoicing-kenya-etims', destination: '/en/blog/kra-etims-kenya-explained', status: 301 },
+
   // These used to point at a slug that is itself a redirect, so every hit took
   // two hops (bare -> /en/... -> final). Repointed straight at the final URL.
   { source: '/how-to-become-a-good-graphic-designer', destination: '/en/blog/pricing-your-freelance-services', status: 301 },

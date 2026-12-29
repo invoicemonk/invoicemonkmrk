@@ -161,6 +161,29 @@ for (const redirect of vercel.redirects) {
   }
 }
 
+// Vercel evaluates redirects top-down, so an unconditional `:path*` catch-all
+// placed above a specific rule silently wins. That is how 20 /blog/<slug> rules
+// ended up redirecting through the generic /blog/:path* prefix first.
+const catchAlls = vercel.redirects
+  .map((redirect, index) => ({ ...redirect, index }))
+  .filter((redirect) => redirect.source.endsWith(':path*') && !redirect.has);
+for (const [index, redirect] of vercel.redirects.entries()) {
+  const { source, destination } = redirect;
+  if (!destination || source.includes(':') || source.includes('*')) continue;
+  for (const catchAll of catchAlls) {
+    if (catchAll.index >= index) continue;
+    const prefix = catchAll.source.slice(0, -':path*'.length);
+    if (!source.startsWith(prefix)) continue;
+    const implied = catchAll.destination?.replace(':path*', source.slice(prefix.length));
+    if (implied && implied !== destination) {
+      failures.push(
+        `redirect shadowed by ${catchAll.source}: ${source} -> ${destination} (catch-all implies ${implied})`,
+      );
+      break;
+    }
+  }
+}
+
 // The canonical legacy mappings live in TypeScript so middleware and tooling
 // can share them. Ensure every 301 mapping was synchronized into the hosting
 // configuration; otherwise the app's 404 rewrite wins before React can help.
