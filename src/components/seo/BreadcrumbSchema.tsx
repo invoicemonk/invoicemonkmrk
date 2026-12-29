@@ -1,7 +1,6 @@
 import { Helmet } from 'react-helmet-async';
 import { useParams } from 'react-router-dom';
-
-const BASE = 'https://invoicemonk.com';
+import { localizedUrl, SITE_URL as BASE } from '@/seo/localize-url';
 
 interface BreadcrumbItem {
   name: string;
@@ -23,11 +22,9 @@ export function BreadcrumbSchema({ items, pageUrl }: BreadcrumbSchemaProps) {
   const { lang } = useParams<{ lang: string }>();
   const prefix = lang?.toLowerCase() || 'en';
 
-  const normalize = (url: string) => {
-    if (url.startsWith('http')) return url;
-    const path = url.startsWith('/') ? url : `/${url}`;
-    return `${BASE}/${prefix}${path}`;
-  };
+  // localizedUrl tolerates both bare (/pricing) and pre-prefixed (/en/guides)
+  // inputs — guide pages pass the latter, which used to yield /en/en/guides.
+  const normalize = (url: string) => localizedUrl(url, prefix, BASE);
 
   const resolvedPageUrl =
     pageUrl || (items.length > 0 ? normalize(items[items.length - 1].url) : `${BASE}/${prefix}`);

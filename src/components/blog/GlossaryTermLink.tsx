@@ -66,7 +66,8 @@ export function GlossaryTermLink({
  */
 export function linkGlossaryTermsInText(
   content: string,
-  termsToLink: string[]
+  termsToLink: string[],
+  lang: string = 'en'
 ): string {
   let result = content;
 
@@ -88,7 +89,11 @@ export function linkGlossaryTermsInText(
           const newText = text.replace(termRegex, (match: string) => {
             if (replaced) return match;
             replaced = true;
-            return `<a href="/glossary?term=${termSlug}" class="glossary-term-link">${match}</a>`;
+            // Must carry the language prefix: a bare /glossary?term=… 301-
+            // redirects to /en/glossary?term=…, so every in-content glossary
+            // link was spending a redirect hop instead of passing link equity
+            // straight to the target page.
+            return `<a href="/${lang}/glossary?term=${termSlug}" class="glossary-term-link">${match}</a>`;
           });
           return newText;
         }

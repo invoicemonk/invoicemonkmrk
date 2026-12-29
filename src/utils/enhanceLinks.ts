@@ -15,6 +15,26 @@ const INTERNAL_DOMAINS = [
 // in-content tracking when they're cited as educational anchor text.
 const TRACKED_PRODUCT_PATHS = new Set(['/en/payments', '/en/invoicing']);
 
+// Language prefixes already present in a path (mirrors LocalizedLink).
+const LANG_SEGMENTS = new Set(['en', 'de', 'fr', 'pt', 'es']);
+
+/**
+ * In-content links are authored as bare paths (/blog/x, /glossary?term=y).
+ * Those 301-redirect to their /en/ equivalent, so every internal link in
+ * article body copy was paying a redirect hop instead of passing link equity
+ * straight to the canonical URL. Prefix them once here rather than editing
+ * hundreds of content strings by hand.
+ *
+ * Leaves alone: hashes, mailto:/tel:, absolute and protocol-relative URLs, and
+ * paths that already carry a language segment.
+ */
+function localizeInternalHref(href: string, lang: string): string {
+  if (!href.startsWith('/') || href.startsWith('//')) return href;
+  const firstSegment = href.split(/[/?#]/)[1] ?? '';
+  if (!firstSegment || LANG_SEGMENTS.has(firstSegment)) return href;
+  return `/${lang}${href}`;
+}
+
 function addOrganicBlogUtm(href: string): string {
   if (!href) return href;
 
@@ -125,7 +145,7 @@ export function enhanceInternalLinks(html: string, langPrefix: string = 'en'): s
       seenTerms.add(key);
     }
 
-    const trackedHref = addOrganicBlogUtm(href);
+    const trackedHref = addOrganicBlogUtm(localizeInternalHref(href, normalizedLang));
     const isExternal = isExternalLink(href);
     const linkType = getLinkType(href);
     

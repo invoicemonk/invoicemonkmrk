@@ -80,7 +80,7 @@ const BlogPost = () => {
       targetCountry: post.targetCountry,
     });
     const glossaryTerms = getGlossaryTermsForPillar(p?.id);
-    return linkGlossaryTermsInText(html, glossaryTerms);
+    return linkGlossaryTermsInText(html, glossaryTerms, lang);
   }, [post, urlLang]);
 
   // Split content around the 2nd <h2> so the ContentUpgradeCard renders after

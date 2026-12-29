@@ -4,13 +4,19 @@ import type { LegalPageContent } from '@/data/legal/types';
 
 interface Props {
   content: LegalPageContent;
-  langPrefix: string;
 }
 
-export function LegalPage({ content, langPrefix }: Props) {
-  const processHtml = (html: string) =>
-    html.replace(/en/g, `/${langPrefix}`);
-
+/**
+ * Legal content is authored with fully-prefixed hrefs (/en/privacy-policy and
+ * mailto:/https: links), so it is injected as-is.
+ *
+ * This used to run `html.replace(/en/g, '/' + langPrefix)` to add the locale
+ * prefix. That replaced every "en" substring in the document, not just route
+ * prefixes, and shipped "and /ensuring the security of your data", "wh/en",
+ * "paym/ent", "G/eneral" plus broken hrefs like //en/privacy-policy and
+ * //en/-US on all four legal pages. Never rewrite prose with a global regex.
+ */
+export function LegalPage({ content }: Props) {
   return (
     <Layout>
       <SEOHead title={content.seoTitle} description={content.seoDescription} />
@@ -48,7 +54,7 @@ export function LegalPage({ content, langPrefix }: Props) {
                 <h2 className="text-heading-md font-semibold text-foreground mt-10 mb-4">
                   {s.title}
                 </h2>
-                <div dangerouslySetInnerHTML={{ __html: processHtml(s.html) }} />
+                <div dangerouslySetInnerHTML={{ __html: s.html }} />
               </section>
             ))}
           </div>

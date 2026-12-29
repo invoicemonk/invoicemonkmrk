@@ -3,6 +3,7 @@ import { useParams } from 'react-router-dom';
 import { Author } from '@/data/authors';
 import type { Pillar, ClusterType } from '@/data/topicalMap';
 import { pillars } from '@/data/topicalMap';
+import { localizedUrl } from '@/seo/localize-url';
 
 interface EntityMention {
   name: string;
@@ -151,10 +152,10 @@ export function ArticleSchema({
   if (pillar) {
     schema.isPartOf = {
       "@type": "WebPage",
-      "@id": `${BASE}/${prefix}${pillar.hubPage}`,
+      "@id": localizedUrl(pillar.hubPage, prefix, BASE),
       "name": pillar.title,
       "description": pillar.description,
-      "url": `${BASE}/${prefix}${pillar.hubPage}`
+      "url": localizedUrl(pillar.hubPage, prefix, BASE)
     };
   }
 
@@ -186,7 +187,7 @@ export function ArticleSchema({
   if (pillar?.targetProduct) {
     schema.citation = {
       "@type": "WebPage",
-      "url": `${BASE}/${prefix}${pillar.targetProduct}`,
+      "url": localizedUrl(pillar.targetProduct, prefix, BASE),
       "name": `Invoicemonk ${pillar.title} Product`
     };
   }
@@ -220,7 +221,7 @@ function buildEntityMentions(
         "@type": "Thing",
         "name": topic.title,
         "description": topic.description,
-        ...(topic.link && { "url": `${BASE}/${prefix}${topic.link.startsWith('/') ? topic.link : '/' + topic.link}` })
+        ...(topic.link && { "url": localizedUrl(topic.link, prefix, BASE) })
       });
     });
 
@@ -231,7 +232,7 @@ function buildEntityMentions(
         "@type": "Thing",
         "name": relatedPillar.title,
         "description": relatedPillar.description,
-        "url": `${BASE}/${prefix}${relatedPillar.hubPage}`
+        "url": localizedUrl(relatedPillar.hubPage, prefix, BASE)
       });
     });
   }
@@ -271,7 +272,7 @@ function buildAboutEntities(
       "@type": "Thing",
       "name": pillar.title,
       "description": pillar.longDescription || pillar.description,
-      "url": `${BASE}/${prefix}${pillar.hubPage}`
+      "url": localizedUrl(pillar.hubPage, prefix, BASE)
     });
 
     // For pillar content, add the central entity
@@ -281,7 +282,7 @@ function buildAboutEntities(
         "name": "Invoicemonk",
         "applicationCategory": "BusinessApplication",
         "description": "All-in-one business finance platform for invoicing, expenses, payments, and accounting",
-        "url": `${BASE}/${prefix}${pillar.targetProduct}`
+        "url": localizedUrl(pillar.targetProduct, prefix, BASE)
       });
     }
   } else if (section) {
@@ -290,7 +291,7 @@ function buildAboutEntities(
       "@type": "Thing",
       "name": section,
       "description": `Articles and guides about ${section.toLowerCase()} for small businesses and freelancers`,
-      "url": `${BASE}/${prefix}/blog?category=${encodeURIComponent(section)}`
+      "url": localizedUrl(`/blog?category=${encodeURIComponent(section)}`, prefix, BASE)
     });
 
     // Add Invoicemonk as secondary about entity for all posts
@@ -310,7 +311,7 @@ function buildAboutEntities(
         "@type": "WebApplication",
         "name": tool.label,
         "description": tool.description,
-        "url": `${BASE}/${prefix}${tool.url}`,
+        "url": localizedUrl(tool.url, prefix, BASE),
         "applicationCategory": "BusinessApplication"
       });
     });

@@ -2,6 +2,7 @@ import { motion, useReducedMotion } from 'framer-motion';
 import { ReactNode } from 'react';
 import { ArrowRight, LucideIcon } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import { Link } from '@/components/LocalizedLink';
 import { cn } from '@/lib/utils';
 
 export interface FloatingElementConfig {
@@ -252,16 +253,16 @@ export function PageHero({
               size="lg"
               className="rounded-full px-8 h-12 shadow-soft-md hover:shadow-soft-lg transition-all duration-300 hover:-translate-y-0.5 group min-w-[160px]"
             >
-              {primaryCta.external !== false ? (
+              {primaryCta.external === true || /^https?:\/\//i.test(primaryCta.href) ? (
                 <a href={primaryCta.href} target="_blank" rel="noopener noreferrer">
                   {primaryCta.text}
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
                 </a>
               ) : (
-                <a href={primaryCta.href}>
+                <Link to={primaryCta.href}>
                   {primaryCta.text}
                   <ArrowRight className="ml-2 w-4 h-4 group-hover:translate-x-0.5 transition-transform" />
-                </a>
+                </Link>
               )}
             </Button>
             {secondaryCta && (
@@ -276,7 +277,9 @@ export function PageHero({
                     {secondaryCta.text}
                   </a>
                 ) : (
-                  <a href={secondaryCta.href}>{secondaryCta.text}</a>
+                  // LocalizedLink adds the /:lang prefix. A bare /pricing anchor
+                  // 301-redirects, so every internal CTA spent a redirect hop.
+                  <Link to={secondaryCta.href}>{secondaryCta.text}</Link>
                 )}
               </Button>
             )}
