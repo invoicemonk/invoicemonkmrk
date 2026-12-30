@@ -8,6 +8,7 @@ import { ScrollToTop } from "@/components/ScrollToTop";
 import { LocaleProvider } from "@/contexts/LocaleContext";
 import { LanguageRedirect } from "@/components/LanguageRedirect";
 import { LanguageLayout } from "@/components/LanguageLayout";
+import { LEGACY_BLOG_REDIRECTS } from "@/seo/legacy-slugs";
 
 // Pages
 import Index from "./pages/Index";
@@ -346,26 +347,21 @@ export const AppRoutes = () => (
               <Route path="features/client-management" element={<Navigate to="../client-management" replace />} />
               <Route path="privacy" element={<Navigate to="../privacy-policy" replace />} />
               <Route path="terms" element={<Navigate to="../terms-of-service" replace />} />
-              <Route path="blog/what-is-an-invoice-definition-guide" element={<Navigate to="../blog/what-is-an-invoice-definition" replace />} />
               <Route path="milestone-billing" element={<Navigate to="../use-cases/milestone-billing" replace />} />
               <Route path="cheapest-international-payments" element={<Navigate to="../cheapest-way-to-receive-international-payments" replace />} />
-              <Route path="blog/the-10-best-personal-finance-blogs-in-the-us-uk-and-canada-that-will-transform-your-money-management" element={<Navigate to="../blog/the-10-best-personal-finance-blogs" replace />} />
-              <Route path="blog/small-business-accounting-basics" element={<Navigate to="../blog/small-business-accounting-guide" replace />} />
-              <Route path="blog/small-business-accounting-for-owners" element={<Navigate to="../blog/small-business-accounting-guide" replace />} />
-              <Route path="blog/the-basics-of-small-business-accounting" element={<Navigate to="../blog/small-business-accounting-guide" replace />} />
-              <Route path="blog/simple-accounting-for-small-business-beginners" element={<Navigate to="../blog/small-business-accounting-guide" replace />} />
 
-              {/* P1 cannibalisation fix — retire legacy e-invoicing long-form
-                  posts in favour of the per-mandate *-explained articles. */}
-              <Route path="blog/e-invoicing-india-gst-guide" element={<Navigate to="../blog/gst-irn-india-explained" replace />} />
-              <Route path="blog/e-invoicing-malaysia-myinvois-guide" element={<Navigate to="../blog/myinvois-malaysia-explained" replace />} />
-              <Route path="blog/e-invoicing-saudi-zatca-guide" element={<Navigate to="../blog/zatca-phase-2-explained" replace />} />
-              <Route path="blog/e-invoicing-nigeria-firs-guide" element={<Navigate to="../blog/firs-mbs-nigeria-explained" replace />} />
-              <Route path="blog/e-invoicing-kenya-etims" element={<Navigate to="../blog/kra-etims-kenya-explained" replace />} />
-
-              {/* Consolidation — Net 30 vs Net 15 merged into the definitive
-                  payment-terms guide (Phase 4 SEO recovery). */}
-              <Route path="blog/payment-terms-comparison-net-30-vs-net-15" element={<Navigate to="../blog/how-to-write-invoice-payment-terms" replace />} />
+              {/* Blog redirects — generated from LEGACY_URL_RULES via
+                  src/seo/legacy-slugs.ts so the client router, vercel.json and
+                  the sitemap/RSS/prerender filters can never disagree. Covers
+                  the P1 cannibalisation fixes, the Net 30/Net 15 consolidation
+                  and Phase 2's merged mandate spin-offs. */}
+              {LEGACY_BLOG_REDIRECTS.map((rule) => (
+                <Route
+                  key={rule.slug}
+                  path={`blog/${rule.slug}`}
+                  element={<Navigate to={`../${rule.to}`} replace />}
+                />
+              ))}
 
 
               {/* 404 within valid language prefix */}

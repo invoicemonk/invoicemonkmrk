@@ -23,18 +23,14 @@ Poland's KSeF (Krajowy System e-Faktur, or National e-Invoice System) is a centr
 
 The system requires invoices to be submitted in the FA(2) XML schema — a Poland-specific structured format that captures all mandatory VAT invoice data. Once submitted, KSeF assigns a unique identification number (numer KSeF) to each invoice, creating an immutable audit trail.
 
-<h3>Why Did Poland Introduce KSeF?</h3><p class="block-answer" data-answer="true">Reduce VAT fraud by enabling real-time cross-referencing of buyer and seller invoice data Simplify VAT audits through centralized, searchable invoice storage</p>
-
-Poland's VAT gap — the difference between expected and collected VAT revenue — has been a persistent challenge. The Ministry of Finance estimates KSeF will:
+<h3>Why Did Poland Introduce KSeF?</h3>Poland's VAT gap — the difference between expected and collected VAT revenue — has been a persistent challenge. The Ministry of Finance estimates KSeF will:
 
 <ul>
 <li><strong>Reduce VAT fraud</strong> by enabling real-time cross-referencing of buyer and seller invoice data</li>
 <li><strong>Simplify VAT audits</strong> through centralized, searchable invoice storage</li>
 <li><strong>Pre-fill VAT returns</strong> using KSeF data, reducing manual reporting burden</li>
 <li><strong>Accelerate VAT refunds</strong> for compliant taxpayers (40-day refund period reduced to 15 days for KSeF users)</li>
-</ul><h2>Who Must Comply With KSeF in 2026?</h2><p class="block-answer" data-answer="true">Who Must Comply With KSeF in 2026 — Phase 1: February 1, 2026 — Large enterprises (annual turnover &gt; 200M PLN, approx.   €46M).</p>
-
-The KSeF mandate applies to all businesses registered for Polish VAT (podatek od towarów i usług) that issue invoices for domestic B2B transactions. The rollout is phased by company size:
+</ul><h2>Who Must Comply With KSeF in 2026?</h2>The KSeF mandate applies to all businesses registered for Polish VAT (podatek od towarów i usług) that issue invoices for domestic B2B transactions. The rollout is phased by company size:
 
 <table border="1">
 <thead><tr><th>Phase</th><th>Date</th><th>Who Must Comply</th></tr></thead>
@@ -42,9 +38,7 @@ The KSeF mandate applies to all businesses registered for Polish VAT (podatek od
 <tr><td>Phase 1</td><td>February 1, 2026</td><td>Large enterprises (annual turnover &gt; 200M PLN, approx. €46M)</td></tr>
 <tr><td>Phase 2</td><td>April 1, 2026</td><td>All remaining VAT-registered businesses, including SMEs and micro-enterprises</td></tr>
 </tbody>
-</table><h3>Are There Any Exemptions?</h3><p class="block-answer" data-answer="true">B2C transactions (consumer invoices) — not required in KSeF initially Invoices issued by the VAT flat-rate scheme for farmers (ryczałt rolny)</p>
-
-Limited exemptions exist for:
+</table><h3>Are There Any Exemptions?</h3>Limited exemptions exist for:
 <ul>
 <li>B2C transactions (consumer invoices) — not required in KSeF initially</li>
 <li>Invoices issued by the VAT flat-rate scheme for farmers (ryczałt rolny)</li>
@@ -53,7 +47,7 @@ Limited exemptions exist for:
 
 Cross-border invoices (EU intra-community and exports) are not currently required via KSeF, though the Ministry has signaled future expansion.
 
-<h2>What Are the Key Deadlines for Poland KSeF?</h2><p class="block-answer" data-answer="true">the Key Deadlines for Poland KSeF includes: January 2022: KSeF launched as a voluntary system July 2024: Original mandatory date postponed due to technical readiness concerns</p><ul>
+<h2>What Are the Key Deadlines for Poland KSeF?</h2><ul>
 <li><strong>January 2022:</strong> KSeF launched as a voluntary system</li>
 <li><strong>July 2024:</strong> Original mandatory date postponed due to technical readiness concerns</li>
 <li><strong>February 1, 2026:</strong> Mandatory for large enterprises</li>
@@ -63,7 +57,7 @@ Cross-border invoices (EU intra-community and exports) are not currently require
 
 All invoices submitted to KSeF must conform to the FA(2) XML schema (Faktura ustrukturyzowana v2). This schema defines mandatory and optional fields, data types, and validation rules.
 
-<h3>What Are the Mandatory FA(2) Fields?</h3><p class="block-answer" data-answer="true">the Mandatory FA(2) Fields includes: Seller and buyer NIP (tax identification numbers) Invoice number and issue date</p><ul>
+<h3>What Are the Mandatory FA(2) Fields?</h3><ul>
 <li>Seller and buyer NIP (tax identification numbers)</li>
 <li>Invoice number and issue date</li>
 <li>Supply date or service period</li>
@@ -72,9 +66,7 @@ All invoices submitted to KSeF must conform to the FA(2) XML schema (Faktura ust
 <li>Net and gross totals</li>
 <li>Currency (PLN for domestic; foreign currency with PLN equivalent for mixed transactions)</li>
 <li>Payment terms and method</li>
-</ul><h3>How Is an Invoice Submitted to KSeF?</h3><p class="block-answer" data-answer="true">Generate the FA(2) XML document in your invoicing software Authenticate with KSeF using your chosen credential</p>
-
-Invoices are submitted via the KSeF API using a qualified electronic seal (kwalifikowany podpis elektroniczny), trusted profile (Profil Zaufany), or a KSeF-specific authorization token. The process:
+</ul><h3>How Is an Invoice Submitted to KSeF?</h3>Invoices are submitted via the KSeF API using a qualified electronic seal (kwalifikowany podpis elektroniczny), trusted profile (Profil Zaufany), or a KSeF-specific authorization token. The process:
 
 <ol>
 <li>Generate the FA(2) XML document in your invoicing software</li>
@@ -82,9 +74,7 @@ Invoices are submitted via the KSeF API using a qualified electronic seal (kwali
 <li>Submit the XML via the KSeF API endpoint</li>
 <li>Receive the unique KSeF number (numer KSeF) confirming acceptance</li>
 <li>The invoice becomes available to the buyer in their KSeF account</li>
-</ol><h2>What Are the Penalties for KSeF Non-Compliance?</h2><p class="block-answer" data-answer="true">the Penalties for KSeF Non-Compliance includes: Up to 100% of the VAT amount on each invoice issued outside KSeF after the mandate date PLN 200 per invoice (approx.</p>
-
-Poland has established significant penalties for non-compliance with KSeF requirements:
+</ol><h2>What Are the Penalties for KSeF Non-Compliance?</h2>Poland has established significant penalties for non-compliance with KSeF requirements:
 
 <ul>
 <li><strong>Up to 100% of the VAT amount</strong> on each invoice issued outside KSeF after the mandate date</li>
@@ -94,7 +84,7 @@ Poland has established significant penalties for non-compliance with KSeF requir
 
 A grace period applies from the mandatory start date through June 30, 2026, during which penalties are not enforced but the obligation to submit exists.
 
-<h2>How to Set Up KSeF E-Invoicing: Step-by-Step</h2><p class="block-answer" data-answer="true">Register on the KSeF portal at podatki. gov.</p><ol>
+<h2>How to Set Up KSeF E-Invoicing: Step-by-Step</h2><ol>
 <li><strong>Register on the KSeF portal</strong> at <a href="https://www.podatki.gov.pl/ksef/">podatki.gov.pl/ksef</a> using your company's NIP</li>
 <li><strong>Obtain authentication credentials:</strong> qualified electronic seal, Profil Zaufany, or generate KSeF API tokens</li>
 <li><strong>Configure your invoicing software</strong> to generate FA(2) XML and connect to the KSeF API</li>
@@ -105,7 +95,7 @@ A grace period applies from the mandatory start date through June 30, 2026, duri
 
 <a href="/en/invoicing">Invoicemonk</a> supports KSeF-compliant invoice generation with FA(2) XML export, automated KSeF submission, and real-time status tracking. Our <a href="/en/compliance">compliance engine</a> validates invoices against KSeF requirements before submission, preventing rejection and penalties.
 
-<h2>Frequently Asked Questions</h2><h3>Can I still issue paper invoices after KSeF becomes mandatory?</h3><p class="block-answer" data-answer="true">No.  After your mandatory date, all domestic B2B invoices must be issued through KSeF.</p><p>No. After your mandatory date, all domestic B2B invoices must be issued through KSeF. Paper or PDF invoices will not satisfy the legal requirement and may trigger penalties.</p><h3>What happens if KSeF is temporarily unavailable?</h3><p class="block-answer" data-answer="true">The Ministry has established an offline procedure: invoices can be issued in FA(2) format and submitted to KSeF within 7 days of the system becoming available again, without penalty.</p><p>The Ministry has established an offline procedure: invoices can be issued in FA(2) format and submitted to KSeF within 7 days of the system becoming available again, without penalty.</p><h3>Do I need KSeF for EU intra-community invoices?</h3><p class="block-answer" data-answer="true">Not currently.  Cross-border invoices are exempt from KSeF, though ViDA (VAT in the Digital Age) regulations may change this in future years.</p><p>Not currently. Cross-border invoices are exempt from KSeF, though ViDA (VAT in the Digital Age) regulations may change this in future years.</p>`,
+<h2>Frequently Asked Questions</h2><h3>Can I still issue paper invoices after KSeF becomes mandatory?</h3><p>No. After your mandatory date, all domestic B2B invoices must be issued through KSeF. Paper or PDF invoices will not satisfy the legal requirement and may trigger penalties.</p><h3>What happens if KSeF is temporarily unavailable?</h3><p>The Ministry has established an offline procedure: invoices can be issued in FA(2) format and submitted to KSeF within 7 days of the system becoming available again, without penalty.</p><h3>Do I need KSeF for EU intra-community invoices?</h3><p>Not currently. Cross-border invoices are exempt from KSeF, though ViDA (VAT in the Digital Age) regulations may change this in future years.</p>`,
     category: 'Tax and Compliance',
     tags: [],
     author: defaultAuthor,
@@ -143,9 +133,7 @@ The FA(2) schema is Poland's national standard for structured e-invoices, design
 
 The schema is published as an XSD (XML Schema Definition) file by the Ministry of Finance and updated periodically. The current production version is FA(2) v2, which replaced FA(1) in 2023.
 
-<h3>How Is FA(2) Structured?</h3><p class="block-answer" data-answer="true">Naglowek (Header): Schema version, invoice form code, system information, creation date Podmiot1 (Seller): NIP, legal name, address, bank account details</p>
-
-The FA(2) XML document is organized into logical sections:
+<h3>How Is FA(2) Structured?</h3>The FA(2) XML document is organized into logical sections:
 
 <ul>
 <li><strong>Naglowek (Header):</strong> Schema version, invoice form code, system information, creation date</li>
@@ -169,9 +157,7 @@ The FA(2) XML document is organized into logical sections:
 <li><strong>KodWaluty (Currency):</strong> ISO 4217 code; PLN for domestic, foreign with exchange rate for international</li>
 <li><strong>P_13_1 through P_13_11:</strong> VAT totals per rate category</li>
 <li><strong>P_15 (Gross Total):</strong> Total amount including VAT</li>
-</ul><h2>What Are Common FA(2) Validation Errors?</h2><p class="block-answer" data-answer="true">What Are Common FA(2) Validation Errors — ERR_NIP: Seller or buyer NIP fails checksum validation — Verify NIP digit calculation algorithm.</p>
-
-KSeF performs real-time validation on submission. Common rejection reasons include:
+</ul><h2>What Are Common FA(2) Validation Errors?</h2>KSeF performs real-time validation on submission. Common rejection reasons include:
 
 <table border="1">
 <thead><tr><th>Error Code</th><th>Description</th><th>Fix</th></tr></thead>
@@ -182,7 +168,7 @@ KSeF performs real-time validation on submission. Common rejection reasons inclu
 <tr><td>ERR_VAT_CALC</td><td>VAT amounts do not match rate × net calculations</td><td>Recalculate with proper PLN rounding rules</td></tr>
 <tr><td>ERR_DATE</td><td>Issue date is in the future or delivery date is invalid</td><td>Verify date logic and format</td></tr>
 </tbody>
-</table><h2>How to Validate FA(2) Before Submission</h2><p class="block-answer" data-answer="true">XSD Validation: Validate your XML against the official FA(2) XSD schema published at podatki. gov.</p><ol>
+</table><h2>How to Validate FA(2) Before Submission</h2><ol>
 <li><strong>XSD Validation:</strong> Validate your XML against the official FA(2) XSD schema published at podatki.gov.pl</li>
 <li><strong>Business Rule Validation:</strong> Check NIP checksums, VAT arithmetic, date logic, and currency rules</li>
 <li><strong>Sandbox Testing:</strong> Submit to the KSeF test environment to catch integration errors</li>
@@ -219,9 +205,7 @@ KSeF performs real-time validation on submission. Common rejection reasons inclu
     excerpt: `Complete walkthrough for KSeF registration: Profil Zaufany, qualified seals, API tokens, and sandbox testing for Polish e-invoicing.`,
     content: `Registering for Poland's KSeF requires a valid NIP, authentication via Profil Zaufany or qualified electronic seal, and API configuration for automated invoice submission. The process takes 2-5 business days depending on your chosen authentication method, and the Ministry of Finance provides a full sandbox environment for testing before going live.
 
-<h2>What Do You Need Before Registering for KSeF?</h2><p class="block-answer" data-answer="true">Active NIP: Your company's 10-digit Polish tax identification number, registered and active with the tax office REGON number: Your statistical identification number from GUS</p>
-
-Before starting KSeF registration, ensure you have:
+<h2>What Do You Need Before Registering for KSeF?</h2>Before starting KSeF registration, ensure you have:
 
 <ul>
 <li><strong>Active NIP:</strong> Your company's 10-digit Polish tax identification number, registered and active with the tax office</li>
@@ -323,7 +307,7 @@ The Polish VAT Act (Ustawa o VAT) as amended for KSeF defines three tiers of pen
 </ul><h3>Tier 3: Buyer-Side Risk</h3><ul>
 <li><strong>Risk:</strong> Denial of input VAT deduction for invoices not registered in KSeF</li>
 <li><strong>Impact:</strong> Buyers may lose the right to deduct VAT on purchases where the supplier failed to submit via KSeF</li>
-</ul><h2>When Does the Grace Period End?</h2><p class="block-answer" data-answer="true">When Does the Grace Period End — Large enterprises: February 1, 2026 — June 30, 2026.</p><table border="1">
+</ul><h2>When Does the Grace Period End?</h2><table border="1">
 <thead><tr><th>Phase</th><th>Mandatory From</th><th>Grace Period Ends</th><th>Full Enforcement</th></tr></thead>
 <tbody>
 <tr><td>Large enterprises</td><td>February 1, 2026</td><td>June 30, 2026</td><td>July 1, 2026</td></tr>
@@ -333,18 +317,14 @@ The Polish VAT Act (Ustawa o VAT) as amended for KSeF defines three tiers of pen
 
 During the grace period, businesses must submit via KSeF but penalties are not enforced. This allows for technical troubleshooting without financial risk.
 
-<h2>What Triggers a KSeF Audit?</h2><p class="block-answer" data-answer="true">Repeated submission failures or high rejection rates Significant discrepancy between JPK_VAT declarations and KSeF-registered invoices</p>
-
-The Ministry of Finance monitors KSeF compliance automatically. Common audit triggers include:
+<h2>What Triggers a KSeF Audit?</h2>The Ministry of Finance monitors KSeF compliance automatically. Common audit triggers include:
 
 <ul>
 <li>Repeated submission failures or high rejection rates</li>
 <li>Significant discrepancy between JPK_VAT declarations and KSeF-registered invoices</li>
 <li>Sudden drop in invoice volume after the mandatory date (suggesting off-system invoicing)</li>
 <li>Buyer complaints about missing KSeF invoices</li>
-</ul><h2>How to Correct KSeF Errors</h2><p class="block-answer" data-answer="true">Issue a correction invoice (faktura korygująca) through KSeF referencing the original KSeF number Submit within 7 days of discovering the error to avoid late-submission penalties</p>
-
-If an invoice is rejected or contains errors:
+</ul><h2>How to Correct KSeF Errors</h2>If an invoice is rejected or contains errors:
 
 <ol>
 <li><strong>Issue a correction invoice (faktura korygująca)</strong> through KSeF referencing the original KSeF number</li>
@@ -405,11 +385,11 @@ Most Polish accounting platforms (e.g., wFirma, Fakturownia, InFakt) are adding 
 <li>KSeF API connection</li>
 <li>Automatic KSeF number tracking</li>
 <li>Correction invoice (faktura korygująca) support via KSeF</li>
-</ul><h2>What Will KSeF Cost My Small Business?</h2><p class="block-answer" data-answer="true">KSeF itself: Free — the government portal and API have no usage fees Software upgrades: PLN 0–500/month depending on your current accounting system's KSeF readiness</p><ul>
+</ul><h2>What Will KSeF Cost My Small Business?</h2><ul>
 <li><strong>KSeF itself:</strong> Free — the government portal and API have no usage fees</li>
 <li><strong>Software upgrades:</strong> PLN 0–500/month depending on your current accounting system's KSeF readiness</li>
 <li><strong>Qualified electronic seal:</strong> PLN 200–500/year if you choose this authentication method (not required — Profil Zaufany is free)</li>
-</ul><h2>Step-by-Step KSeF Setup for Small Businesses</h2><p class="block-answer" data-answer="true">Step-by-Step KSeF Setup for Small Businesses includes: Check your VAT status: Confirm whether you're VAT-registered (active NIP on the White List at wykaz.  podatki.</p><ol>
+</ul><h2>Step-by-Step KSeF Setup for Small Businesses</h2><ol>
 <li><strong>Check your VAT status:</strong> Confirm whether you're VAT-registered (active NIP on the White List at wykaz.podatki.gov.pl)</li>
 <li><strong>Get Profil Zaufany:</strong> Free registration at pz.gov.pl — if you don't already have one</li>
 <li><strong>Register for KSeF:</strong> Use Profil Zaufany to access the KSeF portal and register your company</li>
@@ -467,15 +447,13 @@ Most Polish accounting platforms (e.g., wFirma, Fakturownia, InFakt) are adding 
 <li>Obtain a Polish NIP through the representative</li>
 <li>The representative is jointly liable for your Polish VAT obligations</li>
 <li>Register for KSeF using the assigned NIP</li>
-</ol><h2>What Are the KSeF Authentication Options for Foreign Companies?</h2><p class="block-answer" data-answer="true">the KSeF Authentication Options for Foreign Companies includes: Qualified electronic seal: Obtain from a Polish or EU-qualified trust service provider Qualified electronic signature: A personal signature from an EU-qualified provider</p>
-
-Foreign companies cannot use Profil Zaufany (it requires a Polish PESEL number). Available options:
+</ol><h2>What Are the KSeF Authentication Options for Foreign Companies?</h2>Foreign companies cannot use Profil Zaufany (it requires a Polish PESEL number). Available options:
 
 <ul>
 <li><strong>Qualified electronic seal:</strong> Obtain from a Polish or EU-qualified trust service provider</li>
 <li><strong>Qualified electronic signature:</strong> A personal signature from an EU-qualified provider</li>
 <li><strong>Authorization via fiscal representative:</strong> The representative can manage KSeF access on your behalf</li>
-</ul><h2>Cross-Border Invoicing and KSeF</h2><h3>When KSeF Applies to Cross-Border Transactions</h3><p class="block-answer" data-answer="true">Domestic supplies with Polish VAT: Must go through KSeF EU intra-community supplies: Currently exempt from KSeF, but must still be reported in EU VIES declarations</p><ul>
+</ul><h2>Cross-Border Invoicing and KSeF</h2><h3>When KSeF Applies to Cross-Border Transactions</h3><ul>
 <li><strong>Domestic supplies with Polish VAT:</strong> Must go through KSeF</li>
 <li><strong>EU intra-community supplies:</strong> Currently exempt from KSeF, but must still be reported in EU VIES declarations</li>
 <li><strong>Exports outside EU:</strong> Exempt from KSeF</li>
@@ -520,9 +498,7 @@ Foreign companies cannot use Profil Zaufany (it requires a Polish PESEL number).
 
 CFDI (Comprobante Fiscal Digital por Internet) is Mexico's mandatory electronic invoicing system that requires all tax-relevant transactions to be documented as structured XML files, digitally signed, validated by an authorized certification provider (PAC), and stamped by SAT. The current version, CFDI 4.0, introduced in January 2022 and made mandatory April 2023, adds stricter validation requirements including mandatory RFC verification for both issuers and receivers.
 
-<h3>What Changed from CFDI 3.3 to 4.0?</h3><p class="block-answer" data-answer="true">Mandatory receiver data: Buyer's RFC, legal name, fiscal regime, and tax domicile postal code must match SAT records exactly Uso CFDI alignment: The intended use code (Uso CFDI) must correspond to the receiver's fiscal regime</p>
-
-Key changes in CFDI 4.0 include:
+<h3>What Changed from CFDI 3.3 to 4.0?</h3>Key changes in CFDI 4.0 include:
 
 <ul>
 <li><strong>Mandatory receiver data:</strong> Buyer's RFC, legal name, fiscal regime, and tax domicile postal code must match SAT records exactly</li>
@@ -530,9 +506,7 @@ Key changes in CFDI 4.0 include:
 <li><strong>Export indication:</strong> New field to flag export transactions</li>
 <li><strong>Payment-related CFDIs:</strong> Updated Complemento de Pago version 2.0 for payment receipts</li>
 <li><strong>Stricter cancellation rules:</strong> Receiver acceptance required for cancellation of CFDIs over MXN 1,000</li>
-</ul><h2>Who Must Comply With CFDI 4.0?</h2><p class="block-answer" data-answer="true">Personas morales (legal entities): All corporations, partnerships, and associations registered with SAT Personas físicas con actividad empresarial: Individuals with business activities</p>
-
-CFDI 4.0 is mandatory for all Mexican taxpayers:
+</ul><h2>Who Must Comply With CFDI 4.0?</h2>CFDI 4.0 is mandatory for all Mexican taxpayers:
 
 <ul>
 <li><strong>Personas morales (legal entities):</strong> All corporations, partnerships, and associations registered with SAT</li>
@@ -544,14 +518,14 @@ CFDI 4.0 is mandatory for all Mexican taxpayers:
 
 There are no size-based exemptions — even micro-businesses must issue CFDI 4.0 for all commercial transactions.
 
-<h2>How Does the CFDI Process Work?</h2><p class="block-answer" data-answer="true">Generate XML: Create the CFDI 4.</p><ol>
+<h2>How Does the CFDI Process Work?</h2><ol>
 <li><strong>Generate XML:</strong> Create the CFDI 4.0 XML document with all mandatory fields using your invoicing software</li>
 <li><strong>Digital signature:</strong> Sign the CFDI with your CSD (Certificado de Sello Digital) issued by SAT</li>
 <li><strong>PAC certification:</strong> Submit to your chosen PAC (Proveedor Autorizado de Certificación) for validation and SAT stamping</li>
 <li><strong>Receive timbrado:</strong> The PAC returns the CFDI with SAT's digital stamp (timbre fiscal), confirming validity</li>
 <li><strong>Deliver to receiver:</strong> Provide the XML and optional PDF representation to the buyer</li>
 <li><strong>Store for 5 years:</strong> Both issuer and receiver must retain the XML for the statutory period</li>
-</ol><h2>What Are the CFDI 4.0 Mandatory Fields?</h2><p class="block-answer" data-answer="true">What Are the CFDI 4. 0 Mandatory Fields — RFC Emisor: Issuer's tax ID — Must match SAT registry exactly.</p><table border="1">
+</ol><h2>What Are the CFDI 4.0 Mandatory Fields?</h2><table border="1">
 <thead><tr><th>Field</th><th>Description</th><th>Validation</th></tr></thead>
 <tbody>
 <tr><td>RFC Emisor</td><td>Issuer's tax ID</td><td>Must match SAT registry exactly</td></tr>
@@ -562,16 +536,14 @@ There are no size-based exemptions — even micro-businesses must issue CFDI 4.0
 <tr><td>Uso CFDI</td><td>Intended use code</td><td>Must be valid for the receiver's regime</td></tr>
 <tr><td>Método de Pago</td><td>Payment method (PUE/PPD)</td><td>PUE = paid, PPD = pending (requires Complemento de Pago)</td></tr>
 </tbody>
-</table><h2>What Are the Penalties for CFDI Non-Compliance?</h2><p class="block-answer" data-answer="true">the Penalties for CFDI Non-Compliance includes: MXN 17,020–97,330 per invoice (approx.</p>
-
-SAT enforces significant penalties under the Código Fiscal de la Federación (CFF):
+</table><h2>What Are the Penalties for CFDI Non-Compliance?</h2>SAT enforces significant penalties under the Código Fiscal de la Federación (CFF):
 
 <ul>
 <li><strong>MXN 17,020–97,330 per invoice</strong> (approx. USD 950–5,400) for failure to issue CFDI or issuing non-compliant CFDIs</li>
 <li><strong>Business closure:</strong> SAT can temporarily close establishments for repeated violations (3-15 days)</li>
 <li><strong>RFC cancellation:</strong> Persistent non-compliance can result in SAT cancelling your RFC registration</li>
 <li><strong>Criminal liability:</strong> Fraudulent CFDIs can result in prison sentences of 2-9 years under Mexico's anti-fraud laws</li>
-</ul><h2>How to Set Up CFDI 4.0 E-Invoicing</h2><p class="block-answer" data-answer="true">Obtain your RFC from SAT at sat. gob.</p><ol>
+</ul><h2>How to Set Up CFDI 4.0 E-Invoicing</h2><ol>
 <li><strong>Obtain your RFC</strong> from SAT at sat.gob.mx</li>
 <li><strong>Get your e.firma (FIEL):</strong> Digital certificate for SAT portal access</li>
 <li><strong>Generate CSD:</strong> Certificado de Sello Digital for signing CFDIs</li>
@@ -582,7 +554,7 @@ SAT enforces significant penalties under the Código Fiscal de la Federación (C
 
 <a href="/en/invoicing">Invoicemonk</a> supports CFDI 4.0 generation with integrated PAC certification, automatic RFC validation against SAT records, and Complemento de Pago management. Our <a href="/en/compliance">compliance engine</a> validates all mandatory fields before PAC submission.
 
-<h2>Frequently Asked Questions</h2><h3>Can I still issue CFDI 3.3?</h3><p class="block-answer" data-answer="true">No.  CFDI 3.</p><p>No. CFDI 3.3 was deprecated April 1, 2023. All new invoices must use CFDI 4.0. Existing 3.3 CFDIs remain valid for their original purpose but cannot be re-issued.</p><h3>What is a PAC and do I need one?</h3><p class="block-answer" data-answer="true">A PAC (Proveedor Autorizado de Certificación) is a SAT-authorized company that validates and stamps your CFDIs.  Yes, every CFDI must be certified by a PAC before it's fiscally valid.</p><p>A PAC (Proveedor Autorizado de Certificación) is a SAT-authorized company that validates and stamps your CFDIs. Yes, every CFDI must be certified by a PAC before it's fiscally valid.</p>`,
+<h2>Frequently Asked Questions</h2><h3>Can I still issue CFDI 3.3?</h3><p>No. CFDI 3.3 was deprecated April 1, 2023. All new invoices must use CFDI 4.0. Existing 3.3 CFDIs remain valid for their original purpose but cannot be re-issued.</p><h3>What is a PAC and do I need one?</h3><p>A PAC (Proveedor Autorizado de Certificación) is a SAT-authorized company that validates and stamps your CFDIs. Yes, every CFDI must be certified by a PAC before it's fiscally valid.</p>`,
     category: 'Tax and Compliance',
     tags: [],
     author: defaultAuthor,
@@ -613,9 +585,7 @@ SAT enforces significant penalties under the Código Fiscal de la Federación (C
     excerpt: `Technical guide to CFDI 4.0 XML structure: mandatory fields, Complemento Pago, RFC validation, and Uso CFDI catalog codes.`,
     content: `Mexico's CFDI 4.0 XML schema contains over 100 data fields with strict validation rules enforced by SAT through the PAC certification process. The most common rejection cause is RFC-name mismatch — the receiver's legal name must match SAT records character-for-character, including accent marks and legal entity suffixes.
 
-<h2>What Is the CFDI 4.0 XML Structure?</h2><p class="block-answer" data-answer="true">the CFDI 4.</p>
-
-The CFDI 4.0 XML follows a hierarchical structure defined by SAT's Anexo 20 technical specification:
+<h2>What Is the CFDI 4.0 XML Structure?</h2>The CFDI 4.0 XML follows a hierarchical structure defined by SAT's Anexo 20 technical specification:
 
 <ul>
 <li><strong>cfdi:Comprobante (Root):</strong> Version, date, payment method, currency, total amounts, export flag</li>
@@ -652,7 +622,7 @@ The Uso CFDI field indicates the receiver's intended tax deduction purpose. In C
 <tr><td>I01</td><td>Construcciones</td><td>601, 603, 606, 612, 620, 621, 622, 623, 624, 625, 626</td></tr>
 <tr><td>S01</td><td>Sin efectos fiscales</td><td>All regimes — use when receiver won't deduct</td></tr>
 </tbody>
-</table><h2>Common CFDI 4.0 Rejection Errors</h2><p class="block-answer" data-answer="true">Common CFDI 4. 0 Rejection Errors — CFDI33105: Receiver RFC not found in SAT database — Verify RFC spelling and that receiver is registered.</p><table border="1">
+</table><h2>Common CFDI 4.0 Rejection Errors</h2><table border="1">
 <thead><tr><th>Error</th><th>Cause</th><th>Solution</th></tr></thead>
 <tbody>
 <tr><td>CFDI33105</td><td>Receiver RFC not found in SAT database</td><td>Verify RFC spelling and that receiver is registered</td></tr>
@@ -691,9 +661,7 @@ The Uso CFDI field indicates the receiver's intended tax deduction purpose. In C
     excerpt: `Guide to selecting a PAC (Proveedor Autorizado de Certificación) for CFDI certification. Compare costs, features, and integration options.`,
     content: `Every CFDI issued in Mexico must be certified by a PAC (Proveedor Autorizado de Certificación) — a SAT-authorized company that validates, stamps, and registers your electronic invoices. As of 2026, SAT lists approximately 70 active PACs, ranging from free basic services to enterprise platforms costing MXN 5,000+/month.
 
-<h2>What Is a PAC and Why Do You Need One?</h2><p class="block-answer" data-answer="true">a PAC and Why Do You Need One includes: Receive your signed CFDI XML Validate all fields against SAT rules (RFC, amounts, codes)</p>
-
-A PAC is a private company authorized by SAT to validate CFDI documents, apply the Timbre Fiscal Digital (SAT's digital stamp), and register invoices with SAT's central database. No CFDI is fiscally valid without PAC certification — this is not optional.
+<h2>What Is a PAC and Why Do You Need One?</h2>A PAC is a private company authorized by SAT to validate CFDI documents, apply the Timbre Fiscal Digital (SAT's digital stamp), and register invoices with SAT's central database. No CFDI is fiscally valid without PAC certification — this is not optional.
 
 The PAC's role in the CFDI process:
 <ol>
@@ -717,9 +685,7 @@ The PAC's role in the CFDI process:
 <li><strong>Per-CFDI pricing:</strong> MXN 1–5 per CFDI (approx. USD 0.05–0.28). Good for businesses issuing 50–500 CFDIs/month.</li>
 <li><strong>Flat monthly plans:</strong> MXN 500–5,000/month for unlimited or high-volume certification. Best for 500+ CFDIs/month.</li>
 <li><strong>Enterprise agreements:</strong> Custom pricing for 10,000+ CFDIs/month with SLAs and dedicated support.</li>
-</ul><h2>How to Switch PACs</h2><p class="block-answer" data-answer="true">Choose your new PAC and complete their registration process Update your invoicing software's PAC API credentials</p>
-
-Switching PACs is straightforward because the CFDI format is standardized:
+</ul><h2>How to Switch PACs</h2>Switching PACs is straightforward because the CFDI format is standardized:
 <ol>
 <li>Choose your new PAC and complete their registration process</li>
 <li>Update your invoicing software's PAC API credentials</li>
@@ -762,23 +728,21 @@ Switching PACs is straightforward because the CFDI format is standardized:
 
 The Complemento de Pago is a supplementary CFDI document that records payment receipt against a previously issued invoice. It serves as the official fiscal receipt confirming that payment was made and links back to the original CFDI via its UUID.
 
-<h3>When Is a Complemento de Pago Required?</h3><p class="block-answer" data-answer="true">When the original CFDI was issued with Método de Pago = PPD (payment to be made in installments or deferred) Each time a partial or full payment is received against a PPD CFDI</p><ul>
+<h3>When Is a Complemento de Pago Required?</h3><ul>
 <li>When the original CFDI was issued with Método de Pago = <strong>PPD</strong> (payment to be made in installments or deferred)</li>
 <li>Each time a partial or full payment is received against a PPD CFDI</li>
 <li>For multi-payment scenarios — one REP per payment event</li>
-</ul><h3>When Is It NOT Required?</h3><p class="block-answer" data-answer="true">When the CFDI was issued with Método de Pago = PUE (Pago en Una sola Exhibición — single payment at invoice time) For advance payments where a separate advance CFDI (Tipo "A") was already issued</p><ul>
+</ul><h3>When Is It NOT Required?</h3><ul>
 <li>When the CFDI was issued with Método de Pago = <strong>PUE</strong> (Pago en Una sola Exhibición — single payment at invoice time)</li>
 <li>For advance payments where a separate advance CFDI (Tipo "A") was already issued</li>
-</ul><h2>What Are the Complemento de Pago 2.0 Requirements?</h2><p class="block-answer" data-answer="true">the Complemento de Pago 2. 0 Requirements includes: Pago (Payment section): Date, payment form (cash, transfer, card, etc.</p>
-
-Version 2.0 of the Complemento de Pago, mandatory since January 2022, includes:
+</ul><h2>What Are the Complemento de Pago 2.0 Requirements?</h2>Version 2.0 of the Complemento de Pago, mandatory since January 2022, includes:
 
 <ul>
 <li><strong>Pago (Payment section):</strong> Date, payment form (cash, transfer, card, etc.), currency, exchange rate, amount</li>
 <li><strong>DoctoRelacionado (Related Documents):</strong> UUID of the original CFDI, installment number, previous balance, amount paid, remaining balance, tax breakdown per related document</li>
 <li><strong>ImpuestosDR (Taxes per Related Document):</strong> New in 2.0 — IVA and ISR breakdown must be specified per related CFDI</li>
 <li><strong>ImpuestosP (Payment-level Taxes):</strong> Aggregated tax totals for the payment</li>
-</ul><h2>Timing Rules for Complemento de Pago</h2><p class="block-answer" data-answer="true">Timing Rules for Complemento de Pago includes: Must be issued within 5 business days of receiving payment The payment date (FechaPago) must match the actual bank receipt date</p><ul>
+</ul><h2>Timing Rules for Complemento de Pago</h2><ul>
 <li>Must be issued <strong>within 5 business days</strong> of receiving payment</li>
 <li>The payment date (FechaPago) must match the actual bank receipt date</li>
 <li>For check payments, the date is when the check clears, not when received</li>
@@ -831,14 +795,12 @@ A single payment covering multiple invoices generates one REP with multiple Doct
 
 CFDI cancellation is the process of voiding a previously issued and PAC-certified electronic invoice. Under current SAT rules, cancellation is not unilateral — it requires a structured process with specific justification.
 
-<h3>When Can You Cancel a CFDI?</h3><p class="block-answer" data-answer="true">Invoicing errors: Wrong amounts, RFC, or product descriptions Duplicate issuance: Same transaction invoiced twice</p><ul>
+<h3>When Can You Cancel a CFDI?</h3><ul>
 <li><strong>Invoicing errors:</strong> Wrong amounts, RFC, or product descriptions</li>
 <li><strong>Duplicate issuance:</strong> Same transaction invoiced twice</li>
 <li><strong>Transaction not completed:</strong> Sale or service cancelled before delivery</li>
 <li><strong>Relationship with replacement:</strong> Issuing a corrected CFDI to replace the original</li>
-</ul><h2>What Are the Motivo de Cancelación Codes?</h2><p class="block-answer" data-answer="true">What Are the Motivo de Cancelación Codes — 01: Comprobante emitido con errores con relación — Replacing with a corrected CFDI (must provide replacement UUID).</p>
-
-SAT requires a specific reason code for every cancellation:
+</ul><h2>What Are the Motivo de Cancelación Codes?</h2>SAT requires a specific reason code for every cancellation:
 
 <table border="1">
 <thead><tr><th>Code</th><th>Motivo</th><th>When to Use</th><th>Receiver Acceptance</th></tr></thead>
@@ -848,9 +810,7 @@ SAT requires a specific reason code for every cancellation:
 <tr><td>03</td><td>No se llevó a cabo la operación</td><td>Transaction never took place</td><td>Required if &gt;MXN 1,000</td></tr>
 <tr><td>04</td><td>Operación nominativa relacionada en factura global</td><td>Individual transaction included in a global CFDI</td><td>Not required</td></tr>
 </tbody>
-</table><h2>Receiver Acceptance Process</h2><p class="block-answer" data-answer="true">Receiver Acceptance Process includes: Issuer submits cancellation request through their PAC or SAT portal with motivo code Receiver is notified via their SAT Buzón Tributario (tax mailbox)</p>
-
-For CFDIs exceeding MXN 1,000 (approx. USD 56):
+</table><h2>Receiver Acceptance Process</h2>For CFDIs exceeding MXN 1,000 (approx. USD 56):
 
 <ol>
 <li><strong>Issuer submits cancellation request</strong> through their PAC or SAT portal with motivo code</li>
@@ -914,16 +874,14 @@ CFDIs can only be cancelled within the same fiscal year they were issued or with
 <li><strong>Issuing CFDIs for non-existent transactions:</strong> 2-9 years imprisonment</li>
 <li><strong>Using "ghost" invoices for tax deductions:</strong> Criminal prosecution under anti-money laundering laws</li>
 <li><strong>Operating as an EFOS (Empresa que Factura Operaciones Simuladas):</strong> SAT publishes EFOS lists and freezes bank accounts</li>
-</ul><h2>How Does SAT Detect Non-Compliance?</h2><p class="block-answer" data-answer="true">Cross-referencing: Comparing CFDI data against annual/monthly tax declarations AI analysis: Pattern detection for unusual invoicing behavior</p>
-
-SAT uses automated systems to flag non-compliance:
+</ul><h2>How Does SAT Detect Non-Compliance?</h2>SAT uses automated systems to flag non-compliance:
 
 <ul>
 <li><strong>Cross-referencing:</strong> Comparing CFDI data against annual/monthly tax declarations</li>
 <li><strong>AI analysis:</strong> Pattern detection for unusual invoicing behavior</li>
 <li><strong>EFOS detection:</strong> Identifying companies with high CFDI volume but no corresponding economic activity</li>
 <li><strong>Third-party reporting:</strong> Buyers flagging missing CFDIs when claiming deductions</li>
-</ul><h2>How to Dispute SAT Penalties</h2><p class="block-answer" data-answer="true">Aclaración (Clarification): Submit via SAT portal within 30 business days Recurso de Revocación: Administrative appeal within 45 business days</p><ol>
+</ul><h2>How to Dispute SAT Penalties</h2><ol>
 <li><strong>Aclaración (Clarification):</strong> Submit via SAT portal within 30 business days</li>
 <li><strong>Recurso de Revocación:</strong> Administrative appeal within 45 business days</li>
 <li><strong>Juicio de Nulidad:</strong> Court challenge before the Tribunal Federal de Justicia Administrativa</li>
@@ -975,16 +933,14 @@ Foreign companies without a PE in Mexico:
 <li>Are NOT required to issue CFDI</li>
 <li>The Mexican buyer withholds tax and issues a CFDI with Complemento de Comercio Exterior or retención details</li>
 <li>May still need a generic RFC (XEXX010101000 for foreign entities) for the buyer's CFDI</li>
-</ul><h2>How to Register for RFC as a Foreign Company</h2><p class="block-answer" data-answer="true">Appoint a legal representative: Must have a Mexican CURP and be authorized to act before SAT Gather documentation: Articles of incorporation (apostilled), power of attorney, representative's identification</p><ol>
+</ul><h2>How to Register for RFC as a Foreign Company</h2><ol>
 <li><strong>Appoint a legal representative:</strong> Must have a Mexican CURP and be authorized to act before SAT</li>
 <li><strong>Gather documentation:</strong> Articles of incorporation (apostilled), power of attorney, representative's identification</li>
 <li><strong>Schedule SAT appointment:</strong> In-person at SAT offices or via the SAT Portal</li>
 <li><strong>Obtain RFC:</strong> SAT issues a 12-character RFC for legal entities</li>
 <li><strong>Get e.firma (FIEL):</strong> Digital certificate for SAT portal access — requires in-person visit</li>
 <li><strong>Generate CSD:</strong> Certificado de Sello Digital for signing CFDIs</li>
-</ol><h2>Withholding Requirements for Mexican Buyers</h2><p class="block-answer" data-answer="true">Withholding Requirements for Mexican Buyers includes: ISR withholding: Varies by income type — 25% for services, 15-35% for royalties, 4.</p>
-
-When a Mexican company pays a non-resident without PE:
+</ol><h2>Withholding Requirements for Mexican Buyers</h2>When a Mexican company pays a non-resident without PE:
 <ul>
 <li><strong>ISR withholding:</strong> Varies by income type — 25% for services, 15-35% for royalties, 4.9-10% for interest</li>
 <li><strong>IVA withholding:</strong> 16% for digital services from foreign platforms</li>
@@ -1035,9 +991,7 @@ Colombia's e-invoicing system requires businesses to generate structured electro
 <li><strong>Nómina Electrónica:</strong> Electronic payroll documents (mandatory since 2023)</li>
 <li><strong>Notas Crédito/Débito:</strong> Credit and debit notes linked to original invoices</li>
 <li><strong>Eventos:</strong> Electronic events (receipt confirmation, acceptance, rejection, payment claims)</li>
-</ul><h2>Who Must Comply With DIAN E-Invoicing?</h2><p class="block-answer" data-answer="true">Sales of goods and services subject to IVA IVA-exempt transactions that still require documentation</p>
-
-All taxpayers (contribuyentes) registered with DIAN must issue electronic invoices for:
+</ul><h2>Who Must Comply With DIAN E-Invoicing?</h2>All taxpayers (contribuyentes) registered with DIAN must issue electronic invoices for:
 <ul>
 <li>Sales of goods and services subject to IVA</li>
 <li>IVA-exempt transactions that still require documentation</li>
@@ -1050,29 +1004,27 @@ The mandate applies to:
 <li>Natural persons with business activities (personas naturales comerciantes)</li>
 <li>Non-profit organizations</li>
 <li>Foreign entities with NIT registration</li>
-</ul><h2>What Format Does DIAN Require?</h2><p class="block-answer" data-answer="true">Schema: UBL 2.</p>
-
-DIAN uses UBL 2.1 (Universal Business Language) with Colombian extensions:
+</ul><h2>What Format Does DIAN Require?</h2>DIAN uses UBL 2.1 (Universal Business Language) with Colombian extensions:
 
 <ul>
 <li><strong>Schema:</strong> UBL 2.1 XML with DIAN-specific namespace extensions</li>
 <li><strong>Digital signature:</strong> XAdES-BES using a certificate from an accredited Colombian CA</li>
 <li><strong>CUFE/CUDE:</strong> Unique electronic invoice/document code generated from invoice data</li>
 <li><strong>QR code:</strong> Mandatory on the graphical representation for verification</li>
-</ul><h2>How Does the DIAN Validation Process Work?</h2><p class="block-answer" data-answer="true">Generate UBL 2.</p><ol>
+</ul><h2>How Does the DIAN Validation Process Work?</h2><ol>
 <li><strong>Generate UBL 2.1 XML</strong> with all mandatory fields</li>
 <li><strong>Sign digitally</strong> with XAdES-BES signature</li>
 <li><strong>Generate CUFE</strong> (Código Único de Factura Electrónica) from invoice data hash</li>
 <li><strong>Submit to DIAN</strong> via your proveedor tecnológico or directly through DIAN's API</li>
 <li><strong>DIAN validates</strong> and returns acceptance or rejection within seconds</li>
 <li><strong>Deliver to buyer</strong> with graphical representation (PDF) and XML</li>
-</ol><h2>What Are the Penalties for Non-Compliance?</h2><p class="block-answer" data-answer="true">the Penalties for Non-Compliance includes: Failure to issue e-invoice: Up to 15,000 UVT (approx.</p><ul>
+</ol><h2>What Are the Penalties for Non-Compliance?</h2><ul>
 <li><strong>Failure to issue e-invoice:</strong> Up to 15,000 UVT (approx. COP 636M / ~USD 150,000)</li>
 <li><strong>Late reporting:</strong> 1% of invoice value per day of delay</li>
 <li><strong>Incorrect data:</strong> 3% of invoice value for material errors</li>
 <li><strong>Missing Documento Soporte:</strong> Denial of cost/expense deduction for income tax purposes</li>
 <li><strong>Habilitación failure:</strong> Business cannot issue invoices until completing the DIAN testing process</li>
-</ul><h2>How to Set Up E-Invoicing With DIAN</h2><p class="block-answer" data-answer="true">Register with DIAN at dian. gov.</p><ol>
+</ul><h2>How to Set Up E-Invoicing With DIAN</h2><ol>
 <li><strong>Register with DIAN</strong> at dian.gov.co and obtain your NIT</li>
 <li><strong>Complete habilitación:</strong> DIAN's mandatory testing process where you submit test invoices for validation</li>
 <li><strong>Obtain digital certificate</strong> from an accredited Colombian certification authority</li>
@@ -1111,9 +1063,7 @@ DIAN uses UBL 2.1 (Universal Business Language) with Colombian extensions:
     excerpt: `Documento Soporte is mandatory since August 2022 for Colombian businesses purchasing from non-VAT registered suppliers. Compliance guide.`,
     content: `Colombia's Documento Soporte en Adquisiciones con No Obligados a Facturar became mandatory on August 1, 2022 for all purchases from suppliers who are not required to issue electronic invoices. Without a valid Documento Soporte, buyers cannot deduct the cost as a tax expense — making compliance essential for tax optimization. The document must follow the same UBL 2.1 structure and DIAN validation process as regular e-invoices.
 
-<h2>What Is the Documento Soporte?</h2><p class="block-answer" data-answer="true">the Documento Soporte includes: Not registered for IVA (simplified regime / régimen simple) Natural persons not required to invoice</p>
-
-The Documento Soporte is a structured electronic document that buyers must issue when purchasing goods or services from suppliers who are:
+<h2>What Is the Documento Soporte?</h2>The Documento Soporte is a structured electronic document that buyers must issue when purchasing goods or services from suppliers who are:
 <ul>
 <li>Not registered for IVA (simplified regime / régimen simple)</li>
 <li>Natural persons not required to invoice</li>
@@ -1126,7 +1076,7 @@ Without this document, the buyer cannot:
 <li>Deduct the expense from income tax (renta)</li>
 <li>Claim IVA credits (where applicable)</li>
 <li>Support the cost in case of a DIAN audit</li>
-</ul><h2>When Must You Issue a Documento Soporte?</h2><p class="block-answer" data-answer="true">When purchasing from any supplier who does not issue an electronic invoice When the transaction value is significant enough to affect tax calculations</p><ul>
+</ul><h2>When Must You Issue a Documento Soporte?</h2><ul>
 <li>When purchasing from any supplier who does not issue an electronic invoice</li>
 <li>When the transaction value is significant enough to affect tax calculations</li>
 <li>For both domestic purchases and certain services from non-residents</li>
@@ -1137,14 +1087,14 @@ Documento Soporte is NOT required for:
 <li>Employee salary payments (covered by Nómina Electrónica)</li>
 <li>Purchases already covered by a valid electronic invoice from the seller</li>
 <li>Transactions under the minimum threshold defined by DIAN (currently no minimum — all values apply)</li>
-</ul><h2>What Are the Mandatory Fields?</h2><p class="block-answer" data-answer="true">the Mandatory Fields includes: Buyer data: NIT, legal name, address, fiscal regime Seller data: Identification number (cédula or NIT if available), name, address</p><ul>
+</ul><h2>What Are the Mandatory Fields?</h2><ul>
 <li><strong>Buyer data:</strong> NIT, legal name, address, fiscal regime</li>
 <li><strong>Seller data:</strong> Identification number (cédula or NIT if available), name, address</li>
 <li><strong>Transaction details:</strong> Description, quantities, unit prices, IVA rate and amount</li>
 <li><strong>CUDE:</strong> Código Único del Documento Soporte — unique hash code</li>
 <li><strong>Digital signature:</strong> XAdES-BES from the buyer's digital certificate</li>
 <li><strong>Sequential number:</strong> Buyer's own numbering for Documentos Soporte</li>
-</ul><h2>What Are the Penalties for Non-Compliance?</h2><p class="block-answer" data-answer="true">the Penalties for Non-Compliance includes: Denial of expense deduction: The purchase cost cannot be deducted from taxable income — potentially the most costly consequence Late issuance: 1% of document value per day of delay</p><ul>
+</ul><h2>What Are the Penalties for Non-Compliance?</h2><ul>
 <li><strong>Denial of expense deduction:</strong> The purchase cost cannot be deducted from taxable income — potentially the most costly consequence</li>
 <li><strong>Late issuance:</strong> 1% of document value per day of delay</li>
 <li><strong>Missing documents during audit:</strong> DIAN may reassess taxable income upward and apply penalties</li>
@@ -1180,17 +1130,13 @@ Documento Soporte is NOT required for:
     excerpt: `Colombia's Nómina Electrónica is mandatory since 2023. Guide to electronic payroll reporting, monthly DIAN submission, and penalties.`,
     content: `Colombia's Nómina Electrónica (electronic payroll document) has been mandatory since 2023 for all employers, requiring monthly transmission of payroll data to DIAN in structured electronic format. Employers must report individual employee compensation, deductions, social security contributions, and withholdings. Non-compliance results in denial of payroll expense deductions — potentially the largest tax impact for labor-intensive businesses.
 
-<h2>What Is Nómina Electrónica?</h2><p class="block-answer" data-answer="true">Nómina Electrónica includes: Individual nómina documents: One per employee per pay period Notas de ajuste: Correction documents for errors in previously submitted nóminas</p>
-
-Nómina Electrónica is a structured electronic document that replaces the traditional paper-based payroll records for tax purposes. Each month, employers must generate and transmit to DIAN:
+<h2>What Is Nómina Electrónica?</h2>Nómina Electrónica is a structured electronic document that replaces the traditional paper-based payroll records for tax purposes. Each month, employers must generate and transmit to DIAN:
 
 <ul>
 <li><strong>Individual nómina documents:</strong> One per employee per pay period</li>
 <li><strong>Notas de ajuste:</strong> Correction documents for errors in previously submitted nóminas</li>
 <li><strong>Nómina de eliminación:</strong> Cancellation documents for retracted payments</li>
-</ul><h2>Who Must Comply?</h2><p class="block-answer" data-answer="true">Have employees under a labor contract (contrato laboral) Make payments subject to payroll withholding (retención en la fuente por salarios)</p>
-
-All employers who:
+</ul><h2>Who Must Comply?</h2>All employers who:
 <ul>
 <li>Have employees under a labor contract (contrato laboral)</li>
 <li>Make payments subject to payroll withholding (retención en la fuente por salarios)</li>
@@ -1199,9 +1145,7 @@ All employers who:
 
 This includes companies, sole proprietors with employees, and non-profit organizations with paid staff.
 
-<h2>What Data Must Be Reported?</h2><p class="block-answer" data-answer="true">Employee identification: Cédula number, name, job title Compensation: Base salary, overtime, commissions, bonuses, vacation pay</p>
-
-Each Nómina Electrónica document must include:
+<h2>What Data Must Be Reported?</h2>Each Nómina Electrónica document must include:
 
 <ul>
 <li><strong>Employee identification:</strong> Cédula number, name, job title</li>
@@ -1210,11 +1154,11 @@ Each Nómina Electrónica document must include:
 <li><strong>Social security:</strong> Employer contributions to ARL, SENA, ICBF, caja de compensación</li>
 <li><strong>Net payment:</strong> Amount transferred to employee</li>
 <li><strong>Pay period:</strong> Start and end dates, payment date</li>
-</ul><h2>Transmission Deadlines</h2><p class="block-answer" data-answer="true">Transmission Deadlines includes: Monthly payroll: Within 10 business days of the month following payment Bi-weekly/weekly payroll: Aggregated into monthly submission within the same deadline</p><ul>
+</ul><h2>Transmission Deadlines</h2><ul>
 <li><strong>Monthly payroll:</strong> Within 10 business days of the month following payment</li>
 <li><strong>Bi-weekly/weekly payroll:</strong> Aggregated into monthly submission within the same deadline</li>
 <li><strong>Corrections:</strong> Must be submitted before the next nómina period</li>
-</ul><h2>What Are the Consequences of Non-Compliance?</h2><p class="block-answer" data-answer="true">the Consequences of Non-Compliance includes: Denial of payroll expense deduction: DIAN will disallow payroll costs as tax deductions — for a company with COP 1 billion annual payroll, this could increase taxable income by the same amount Penalties for late transmission: Calculated based on DIAN's standard penalty…</p><ul>
+</ul><h2>What Are the Consequences of Non-Compliance?</h2><ul>
 <li><strong>Denial of payroll expense deduction:</strong> DIAN will disallow payroll costs as tax deductions — for a company with COP 1 billion annual payroll, this could increase taxable income by the same amount</li>
 <li><strong>Penalties for late transmission:</strong> Calculated based on DIAN's standard penalty formula</li>
 <li><strong>Audit risk:</strong> Missing nómina electrónica is a red flag for DIAN payroll audits</li>
@@ -1250,24 +1194,20 @@ While <a href="/en/invoicing">Invoicemonk</a> primarily focuses on invoicing, ou
     excerpt: `Colombian e-invoicing corrections require electronic Nota Crédito or Nota Débito validated by DIAN. Rules, scenarios, and compliance guide.`,
     content: `Colombia's electronic credit notes (Notas Crédito) and debit notes (Notas Débito) must follow the same UBL 2.1 validation process as regular e-invoices, submitted to DIAN with a CUDE code and linked to the original invoice's CUFE. Issuing manual or paper-based correction notes is no longer valid — all adjustments must be electronic and DIAN-validated.
 
-<h2>When Do You Need a Nota Crédito?</h2><p class="block-answer" data-answer="true">Returns: Customer returns goods, full or partial refund Discounts: Retroactive discounts applied after invoice issuance</p>
-
-A Nota Crédito (credit note) reduces the value of a previously issued electronic invoice:
+<h2>When Do You Need a Nota Crédito?</h2>A Nota Crédito (credit note) reduces the value of a previously issued electronic invoice:
 
 <ul>
 <li><strong>Returns:</strong> Customer returns goods, full or partial refund</li>
 <li><strong>Discounts:</strong> Retroactive discounts applied after invoice issuance</li>
 <li><strong>Price adjustments:</strong> Overcharging errors corrected</li>
 <li><strong>Complete cancellation:</strong> Voiding the entire invoice (credit note for full amount)</li>
-</ul><h2>When Do You Need a Nota Débito?</h2><p class="block-answer" data-answer="true">Undercharging corrections: Original invoice was below the correct amount Interest charges: Late payment interest added</p>
-
-A Nota Débito (debit note) increases the value of a previously issued invoice:
+</ul><h2>When Do You Need a Nota Débito?</h2>A Nota Débito (debit note) increases the value of a previously issued invoice:
 
 <ul>
 <li><strong>Undercharging corrections:</strong> Original invoice was below the correct amount</li>
 <li><strong>Interest charges:</strong> Late payment interest added</li>
 <li><strong>Additional services:</strong> Post-invoice additions to the same transaction</li>
-</ul><h2>What Are the Technical Requirements?</h2><p class="block-answer" data-answer="true">the Technical Requirements includes: Format: UBL 2.</p><ul>
+</ul><h2>What Are the Technical Requirements?</h2><ul>
 <li><strong>Format:</strong> UBL 2.1 XML with Colombian extensions (same as regular e-invoice)</li>
 <li><strong>CUDE:</strong> Unique document code generated from the note's data</li>
 <li><strong>Reference:</strong> Must include the original invoice's CUFE (unique invoice code)</li>
@@ -1332,13 +1272,13 @@ A Nota Débito (debit note) increases the value of a previously issued invoice:
 <li><strong>Material errors:</strong> 3% of the incorrect invoice amount</li>
 <li><strong>Missing mandatory fields:</strong> DIAN rejection + reissuance requirement</li>
 <li><strong>Failed habilitación:</strong> Cannot issue invoices until testing is completed</li>
-</ul><h2>What Triggers a DIAN E-Invoicing Audit?</h2><p class="block-answer" data-answer="true">Discrepancies between e-invoices and IVA/renta declarations Missing Documentos Soporte for deducted expenses</p><ul>
+</ul><h2>What Triggers a DIAN E-Invoicing Audit?</h2><ul>
 <li>Discrepancies between e-invoices and IVA/renta declarations</li>
 <li>Missing Documentos Soporte for deducted expenses</li>
 <li>Customer complaints about unreceived e-invoices</li>
 <li>High volume of credit notes relative to invoices (potential fraud indicator)</li>
 <li>Failure to complete habilitación process</li>
-</ul><h2>How to Respond to DIAN Penalties</h2><p class="block-answer" data-answer="true">Recurso de Reconsideración: Administrative appeal within 2 months of notification Demanda de Nulidad: Legal challenge before the Consejo de Estado (administrative court)</p><ol>
+</ul><h2>How to Respond to DIAN Penalties</h2><ol>
 <li><strong>Recurso de Reconsideración:</strong> Administrative appeal within 2 months of notification</li>
 <li><strong>Demanda de Nulidad:</strong> Legal challenge before the Consejo de Estado (administrative court)</li>
 <li><strong>Voluntary correction:</strong> Self-correcting before DIAN detection reduces penalties by up to 75%</li>
@@ -1388,16 +1328,14 @@ A foreign company has a permanent establishment (establecimiento permanente) in 
 <li>Colombian buyer issues Documento Soporte for the purchase</li>
 <li>May need to register as a "no-domiciliado" for withholding purposes</li>
 <li>Digital services from abroad may be subject to IVA collection obligations</li>
-</ul><h2>How to Register for NIT as a Foreign Company</h2><p class="block-answer" data-answer="true">Appoint a legal representative: Must be domiciled in Colombia with a Colombian cédula Register with DIAN: Submit RUT (Registro Único Tributario) application at dian. gov.</p><ol>
+</ul><h2>How to Register for NIT as a Foreign Company</h2><ol>
 <li><strong>Appoint a legal representative:</strong> Must be domiciled in Colombia with a Colombian cédula</li>
 <li><strong>Register with DIAN:</strong> Submit RUT (Registro Único Tributario) application at dian.gov.co</li>
 <li><strong>Obtain NIT:</strong> Tax identification number assigned by DIAN</li>
 <li><strong>Complete habilitación:</strong> Submit test e-invoices to DIAN for validation</li>
 <li><strong>Obtain digital certificate:</strong> From a Colombian-accredited certification authority</li>
 <li><strong>Begin production e-invoicing</strong></li>
-</ol><h2>Withholding Obligations for Colombian Buyers</h2><p class="block-answer" data-answer="true">Withholding Obligations for Colombian Buyers includes: Income tax withholding: 15-20% depending on payment type IVA withholding: 15% of IVA for payments to non-residents providing services</p>
-
-When Colombian companies pay non-resident suppliers:
+</ol><h2>Withholding Obligations for Colombian Buyers</h2>When Colombian companies pay non-resident suppliers:
 
 <ul>
 <li><strong>Income tax withholding:</strong> 15-20% depending on payment type</li>
@@ -1448,23 +1386,19 @@ RO e-Factura is Romania's national electronic invoicing system that centralizes 
 <li><strong>July 2023:</strong> High-risk products (agriculture, alcohol, construction) required e-invoicing</li>
 <li><strong>January 1, 2024:</strong> All B2B transactions between Romanian VAT-registered businesses require e-invoicing</li>
 <li><strong>2023-present:</strong> e-Transport system mandatory for high-risk goods movement</li>
-</ul><h2>Who Must Comply?</h2><p class="block-answer" data-answer="true">Large enterprises, medium enterprises, small enterprises, and micro-enterprises Foreign companies with Romanian VAT registration</p>
-
-All businesses registered for Romanian VAT that conduct B2B transactions with other Romanian VAT-registered entities:
+</ul><h2>Who Must Comply?</h2>All businesses registered for Romanian VAT that conduct B2B transactions with other Romanian VAT-registered entities:
 
 <ul>
 <li>Large enterprises, medium enterprises, small enterprises, and micro-enterprises</li>
 <li>Foreign companies with Romanian VAT registration</li>
 <li>Self-employed professionals (PFA - Persoană Fizică Autorizată) if VAT-registered</li>
-</ul><h2>What Format Does RO e-Factura Use?</h2><p class="block-answer" data-answer="true">Base standard: UBL 2.</p>
-
-Romania uses CIUS-RO (Core Invoice Usage Specification - Romania), a national profile based on the European standard EN 16931 and implemented in UBL 2.1 XML:
+</ul><h2>What Format Does RO e-Factura Use?</h2>Romania uses CIUS-RO (Core Invoice Usage Specification - Romania), a national profile based on the European standard EN 16931 and implemented in UBL 2.1 XML:
 
 <ul>
 <li><strong>Base standard:</strong> UBL 2.1 XML conforming to EN 16931 semantic model</li>
 <li><strong>Romanian extensions:</strong> Additional mandatory fields for CUI/CIF (tax ID), Romanian-specific tax codes</li>
 <li><strong>Validation:</strong> ANAF performs schema and business rule validation in real-time</li>
-</ul><h2>How Does the RO e-Factura Process Work?</h2><p class="block-answer" data-answer="true">Generate CIUS-RO XML from your invoicing software Submit to ANAF via the SPV (Spațiul Privat Virtual) portal or API</p><ol>
+</ul><h2>How Does the RO e-Factura Process Work?</h2><ol>
 <li><strong>Generate CIUS-RO XML</strong> from your invoicing software</li>
 <li><strong>Submit to ANAF</strong> via the SPV (Spațiul Privat Virtual) portal or API</li>
 <li><strong>ANAF validates</strong> and assigns a unique index number</li>
@@ -1474,7 +1408,7 @@ Romania uses CIUS-RO (Core Invoice Usage Specification - Romania), a national pr
 
 The submission must happen within 5 calendar days of the invoice issue date.
 
-<h2>What Are the Penalties for Non-Compliance?</h2><p class="block-answer" data-answer="true">What Are the Penalties for Non-Compliance — Large enterprises: RON 5,000–10,000 — €1,000–2,000.</p><table border="1">
+<h2>What Are the Penalties for Non-Compliance?</h2><table border="1">
 <thead><tr><th>Company Size</th><th>Penalty per Invoice</th><th>Approx. EUR</th></tr></thead>
 <tbody>
 <tr><td>Large enterprises</td><td>RON 5,000–10,000</td><td>€1,000–2,000</td></tr>
@@ -1524,9 +1458,7 @@ Alongside RO e-Factura, Romania operates the e-Transport system for tracking phy
     excerpt: `Technical guide to Romania's CIUS-RO XML format — UBL 2.1 profile, required fields, ANAF validation rules, and common errors.`,
     content: `Romania's CIUS-RO (Core Invoice Usage Specification - Romania) is a national customization of UBL 2.1 aligned with the European standard EN 16931. The format defines over 100 data fields with strict ANAF validation rules — invoices failing validation are rejected immediately and must be corrected and resubmitted within the 5-day deadline.
 
-<h2>What Is CIUS-RO?</h2><p class="block-answer" data-answer="true">CIUS-RO includes: Base: UBL 2.</p>
-
-CIUS-RO is Romania's implementation of the European e-invoice standard, building on the EN 16931 semantic data model with Romanian-specific requirements:
+<h2>What Is CIUS-RO?</h2>CIUS-RO is Romania's implementation of the European e-invoice standard, building on the EN 16931 semantic data model with Romanian-specific requirements:
 
 <ul>
 <li><strong>Base:</strong> UBL 2.1 XML following EN 16931 Core Invoice</li>
@@ -1547,7 +1479,7 @@ CIUS-RO is Romania's implementation of the European e-invoice standard, building
 <li><strong>Currency:</strong> RON for domestic; EUR or other for cross-border</li>
 <li><strong>VAT breakdown:</strong> Per rate (19% standard, 9% reduced, 5% reduced)</li>
 <li><strong>Line items:</strong> Description, quantity, unit price, VAT rate, amounts</li>
-</ul><h2>Common ANAF Validation Errors</h2><p class="block-answer" data-answer="true">Common ANAF Validation Errors — CUI_INVALID: Tax ID fails checksum or not found in ANAF — Verify CUI at mfinante.  gov.</p><table border="1">
+</ul><h2>Common ANAF Validation Errors</h2><table border="1">
 <thead><tr><th>Error</th><th>Description</th><th>Solution</th></tr></thead>
 <tbody>
 <tr><td>CUI_INVALID</td><td>Tax ID fails checksum or not found in ANAF</td><td>Verify CUI at mfinante.gov.ro</td></tr>
@@ -1591,7 +1523,7 @@ CIUS-RO is Romania's implementation of the European e-invoice standard, building
 
 e-Transport is Romania's goods monitoring system that tracks physical movement of certain product categories. Before goods leave the origin, the sender must register the transport in ANAF's system and receive a UIT (Unique Identification of Transport) code that must accompany the goods during transit.
 
-<h2>Which Goods Require e-Transport Registration?</h2><p class="block-answer" data-answer="true">Vegetables and fruits (fresh and processed) Alcoholic beverages (spirits, wine, beer)</p><ul>
+<h2>Which Goods Require e-Transport Registration?</h2><ul>
 <li><strong>Vegetables and fruits</strong> (fresh and processed)</li>
 <li><strong>Alcoholic beverages</strong> (spirits, wine, beer)</li>
 <li><strong>Tobacco products</strong></li>
@@ -1602,13 +1534,13 @@ e-Transport is Romania's goods monitoring system that tracks physical movement o
 
 The obligation applies to both domestic transport and cross-border movements (imports/exports).
 
-<h2>How Does e-Transport Work?</h2><p class="block-answer" data-answer="true">Before dispatch: Register the transport in ANAF's e-Transport system (via SPV portal or API) Provide details: Sender, receiver, goods description, quantities, vehicle registration, route</p><ol>
+<h2>How Does e-Transport Work?</h2><ol>
 <li><strong>Before dispatch:</strong> Register the transport in ANAF's e-Transport system (via SPV portal or API)</li>
 <li><strong>Provide details:</strong> Sender, receiver, goods description, quantities, vehicle registration, route</li>
 <li><strong>Receive UIT code:</strong> ANAF generates a unique transport identification code</li>
 <li><strong>Attach UIT to goods:</strong> The code must be available (physically or electronically) during transit</li>
 <li><strong>ANAF monitoring:</strong> Road checkpoints and inspectors can verify the UIT</li>
-</ol><h2>What Are the e-Transport Penalties?</h2><p class="block-answer" data-answer="true">the e-Transport Penalties includes: Transport without UIT: RON 10,000–50,000 for the transporter Incorrect declarations: RON 10,000–50,000 for the declarant</p><ul>
+</ol><h2>What Are the e-Transport Penalties?</h2><ul>
 <li><strong>Transport without UIT:</strong> RON 10,000–50,000 for the transporter</li>
 <li><strong>Incorrect declarations:</strong> RON 10,000–50,000 for the declarant</li>
 <li><strong>Goods confiscation:</strong> High-risk goods without valid UIT can be seized</li>
@@ -1649,23 +1581,23 @@ The two systems are linked — the e-invoice (RO e-Factura) documents the transa
     excerpt: `ANAF penalties for RO e-Factura violations: RON 5,000-10,000 for large firms, RON 2,500-5,000 for SMEs. Complete penalty guide.`,
     content: `Romania's ANAF enforces RO e-Factura compliance through tiered penalties: RON 5,000–10,000 (€1,000–2,000) for large enterprises and RON 2,500–5,000 (€500–1,000) for SMEs per unreported invoice. Beyond fines, invoices not registered in RO e-Factura are considered invalid fiscal documents — meaning buyers cannot deduct VAT on non-compliant invoices.
 
-<h2>Penalty Structure by Company Size</h2><p class="block-answer" data-answer="true">Penalty Structure by Company Size — Large enterprises (întreprinderi mari): RON 5,000–10,000 — €1,000–2,000.</p><table border="1">
+<h2>Penalty Structure by Company Size</h2><table border="1">
 <thead><tr><th>Company Type</th><th>Fine per Invoice</th><th>EUR Equivalent</th><th>Additional Risk</th></tr></thead>
 <tbody>
 <tr><td>Large enterprises (întreprinderi mari)</td><td>RON 5,000–10,000</td><td>€1,000–2,000</td><td>Enhanced ANAF scrutiny</td></tr>
 <tr><td>Medium enterprises</td><td>RON 2,500–5,000</td><td>€500–1,000</td><td>VAT deduction denial for buyers</td></tr>
 <tr><td>Small/micro enterprises</td><td>RON 2,500–5,000</td><td>€500–1,000</td><td>Potential business registration issues</td></tr>
 </tbody>
-</table><h2>Indirect Penalties</h2><p class="block-answer" data-answer="true">Indirect Penalties includes: VAT deduction denial: Buyers receiving invoices not registered in RO e-Factura lose the right to deduct input VAT Invalid fiscal document: An invoice not in RO e-Factura cannot be used as supporting documentation for expenses</p><ul>
+</table><h2>Indirect Penalties</h2><ul>
 <li><strong>VAT deduction denial:</strong> Buyers receiving invoices not registered in RO e-Factura lose the right to deduct input VAT</li>
 <li><strong>Invalid fiscal document:</strong> An invoice not in RO e-Factura cannot be used as supporting documentation for expenses</li>
 <li><strong>Cross-referencing with e-Transport:</strong> ANAF detects goods movements without corresponding e-invoices</li>
-</ul><h2>Common Compliance Failures</h2><p class="block-answer" data-answer="true">Common Compliance Failures includes: Late submission: Invoice issued but not uploaded to ANAF within 5 calendar days Format errors: CIUS-RO validation failures causing rejection</p><ul>
+</ul><h2>Common Compliance Failures</h2><ul>
 <li><strong>Late submission:</strong> Invoice issued but not uploaded to ANAF within 5 calendar days</li>
 <li><strong>Format errors:</strong> CIUS-RO validation failures causing rejection</li>
 <li><strong>Missing invoices:</strong> Issuing paper or PDF invoices instead of e-invoices</li>
 <li><strong>Incorrect tax IDs:</strong> CUI/CIF validation failures</li>
-</ul><h2>How to Correct RO e-Factura Errors</h2><p class="block-answer" data-answer="true">For rejected invoices: Fix the validation errors and resubmit within the 5-day window For incorrect invoices: Issue a storno (cancellation) followed by a corrected e-invoice</p><ol>
+</ul><h2>How to Correct RO e-Factura Errors</h2><ol>
 <li><strong>For rejected invoices:</strong> Fix the validation errors and resubmit within the 5-day window</li>
 <li><strong>For incorrect invoices:</strong> Issue a storno (cancellation) followed by a corrected e-invoice</li>
 <li><strong>For late submissions:</strong> Submit immediately — late is better than missing, but expect potential fines</li>
@@ -1700,7 +1632,7 @@ The two systems are linked — the e-invoice (RO e-Factura) documents the transa
     excerpt: `Foreign companies with Romanian VAT must use RO e-Factura. Guide to VAT registration, fiscal representatives, and cross-border rules.`,
     content: `Foreign companies registered for Romanian VAT must comply with RO e-Factura for all domestic B2B transactions. Non-EU companies must appoint a fiscal representative (reprezentant fiscal) who is jointly liable for Romanian tax obligations. EU companies can register directly under EU VAT rules without a fiscal representative, but must still submit invoices through ANAF's e-Factura system.
 
-<h2>When Must Foreign Companies Use RO e-Factura?</h2><p class="block-answer" data-answer="true">VAT-registered in Romania: All B2B domestic transactions must go through RO e-Factura Fixed establishment in Romania: Same obligations as Romanian companies</p><ul>
+<h2>When Must Foreign Companies Use RO e-Factura?</h2><ul>
 <li><strong>VAT-registered in Romania:</strong> All B2B domestic transactions must go through RO e-Factura</li>
 <li><strong>Fixed establishment in Romania:</strong> Same obligations as Romanian companies</li>
 <li><strong>Not VAT-registered:</strong> No RO e-Factura obligation — the Romanian buyer handles VAT via reverse charge</li>
@@ -1715,7 +1647,7 @@ The two systems are linked — the e-invoice (RO e-Factura) documents the transa
 <li>The representative submits VAT registration on your behalf</li>
 <li>Representative is jointly liable for Romanian VAT obligations</li>
 <li>Obtain CUI and register for SPV access</li>
-</ol><h2>Cross-Border Transactions and RO e-Factura</h2><p class="block-answer" data-answer="true">Cross-Border Transactions and RO e-Factura includes: Domestic B2B (both parties VAT-registered in RO): Must use RO e-Factura EU intra-community supplies: Not currently required via RO e-Factura (reported through Recapitulative Statement)</p><ul>
+</ol><h2>Cross-Border Transactions and RO e-Factura</h2><ul>
 <li><strong>Domestic B2B (both parties VAT-registered in RO):</strong> Must use RO e-Factura</li>
 <li><strong>EU intra-community supplies:</strong> Not currently required via RO e-Factura (reported through Recapitulative Statement)</li>
 <li><strong>Exports outside EU:</strong> Not required via RO e-Factura</li>
@@ -1764,25 +1696,21 @@ Unlike countries that mandate e-invoice exchange (where the invoice itself is tr
 <li><strong>Universal scope:</strong> All invoices with Hungarian ÁFA (VAT) are covered — B2B, B2C, domestic, and international</li>
 <li><strong>Data reporting, not invoice exchange:</strong> NAV receives the data; the actual invoice exchange is between buyer and seller</li>
 <li><strong>EU's highest VAT rate:</strong> Hungary's standard ÁFA rate is 27% — the highest in the EU</li>
-</ul><h2>Who Must Comply?</h2><p class="block-answer" data-answer="true">All legal entities registered for Hungarian ÁFA Self-employed individuals (egyéni vállalkozó) issuing invoices</p>
-
-All Hungarian taxpayers who issue invoices:
+</ul><h2>Who Must Comply?</h2>All Hungarian taxpayers who issue invoices:
 
 <ul>
 <li><strong>All legal entities</strong> registered for Hungarian ÁFA</li>
 <li><strong>Self-employed individuals</strong> (egyéni vállalkozó) issuing invoices</li>
 <li><strong>Foreign companies</strong> with Hungarian VAT registration</li>
 <li><strong>B2C invoices:</strong> Since January 2021, consumer invoices must also be reported</li>
-</ul><h2>What Are the Key Deadlines?</h2><p class="block-answer" data-answer="true">What Are the Key Deadlines — Software-generated invoices: Immediately / within 24 hours.</p><table border="1">
+</ul><h2>What Are the Key Deadlines?</h2><table border="1">
 <thead><tr><th>Invoice Type</th><th>Reporting Deadline</th></tr></thead>
 <tbody>
 <tr><td>Software-generated invoices</td><td>Immediately / within 24 hours</td></tr>
 <tr><td>Manually created invoices</td><td>Within 5 calendar days</td></tr>
 <tr><td>Modifications/corrections</td><td>Same deadlines as original invoice</td></tr>
 </tbody>
-</table><h2>How Does NAV Online Számla XML 3.0 Work?</h2><p class="block-answer" data-answer="true">Invoice header: Invoice number, dates, supplier/customer data, currency Line item data: Product descriptions, quantities, unit prices, ÁFA rates and amounts</p>
-
-The current NAV XML 3.0 schema requires:
+</table><h2>How Does NAV Online Számla XML 3.0 Work?</h2>The current NAV XML 3.0 schema requires:
 
 <ul>
 <li><strong>Invoice header:</strong> Invoice number, dates, supplier/customer data, currency</li>
@@ -1797,7 +1725,7 @@ Reporting is done through NAV's REST API:
 <li>Generate API credentials (user/password + signature key)</li>
 <li>Submit invoice data XML via the API</li>
 <li>Receive confirmation or error response</li>
-</ol><h2>What Are the Penalties?</h2><p class="block-answer" data-answer="true">the Penalties includes: HUF 500,000 per invoice (approx.</p><ul>
+</ol><h2>What Are the Penalties?</h2><ul>
 <li><strong>HUF 500,000 per invoice</strong> (approx. €1,300) for failure to report or late reporting</li>
 <li><strong>Daily penalties</strong> for systematic non-compliance</li>
 <li><strong>Potential VAT audit triggering</strong> from reporting gaps</li>
@@ -1847,7 +1775,7 @@ NAV XML 3.0 (invoiceData v3.0) is the mandatory data format for reporting invoic
 <li><strong>invoiceHead:</strong> Supplier and customer data, invoice category, payment method</li>
 <li><strong>invoiceLines:</strong> Individual line items with product data, quantities, prices, and ÁFA breakdown</li>
 <li><strong>invoiceSummary:</strong> Aggregated totals per ÁFA rate category</li>
-</ul><h2>Mandatory Fields — Header (invoiceHead)</h2><p class="block-answer" data-answer="true">Mandatory Fields — Header (invoiceHead) includes: supplierInfo: Tax number (adószám), name, address — validated against NAV registry customerInfo: Tax number (if B2B), name, address</p><ul>
+</ul><h2>Mandatory Fields — Header (invoiceHead)</h2><ul>
 <li><strong>supplierInfo:</strong> Tax number (adószám), name, address — validated against NAV registry</li>
 <li><strong>customerInfo:</strong> Tax number (if B2B), name, address</li>
 <li><strong>invoiceNumber:</strong> Unique sequential number</li>
@@ -1855,9 +1783,7 @@ NAV XML 3.0 (invoiceData v3.0) is the mandatory data format for reporting invoic
 <li><strong>invoiceCategory:</strong> NORMAL, SIMPLIFIED, or AGGREGATE</li>
 <li><strong>paymentMethod:</strong> TRANSFER, CASH, CARD, VOUCHER, OTHER</li>
 <li><strong>currencyCode:</strong> HUF or foreign currency with exchange rate</li>
-</ul><h2>Mandatory Fields — Lines (invoiceLines)</h2><p class="block-answer" data-answer="true">Mandatory Fields — Lines (invoiceLines) includes: lineDescription: Product or service description quantity: Number of units</p>
-
-Each line item requires:
+</ul><h2>Mandatory Fields — Lines (invoiceLines)</h2>Each line item requires:
 <ul>
 <li><strong>lineDescription:</strong> Product or service description</li>
 <li><strong>quantity:</strong> Number of units</li>
@@ -1867,7 +1793,7 @@ Each line item requires:
 <li><strong>lineVatRate:</strong> ÁFA rate (27%, 18%, 5%, or exempt)</li>
 <li><strong>lineVatAmount:</strong> Calculated ÁFA for this line</li>
 <li><strong>lineGrossAmount:</strong> Gross amount including ÁFA</li>
-</ul><h2>Common Validation Errors</h2><p class="block-answer" data-answer="true">Common Validation Errors — TAXNUM_INVALID: Supplier or customer tax number format incorrect — Use 8-digit adószám format: XXXXXXXX-Y-ZZ.</p><table border="1">
+</ul><h2>Common Validation Errors</h2><table border="1">
 <thead><tr><th>Error Code</th><th>Description</th><th>Fix</th></tr></thead>
 <tbody>
 <tr><td>TAXNUM_INVALID</td><td>Supplier or customer tax number format incorrect</td><td>Use 8-digit adószám format: XXXXXXXX-Y-ZZ</td></tr>
@@ -1876,9 +1802,7 @@ Each line item requires:
 <tr><td>SUMMARY_MISMATCH</td><td>Summary totals don't match line item aggregation</td><td>Recalculate summaries from line data</td></tr>
 <tr><td>DUPLICATE_INVOICE</td><td>Invoice number already reported</td><td>Ensure unique numbering per tax year</td></tr>
 </tbody>
-</table><h2>API Authentication</h2><p class="block-answer" data-answer="true">API Authentication includes: Technical user credentials: Login/password pair created on the NAV portal Request signature: HMAC-SHA512 hash of request data using the signature key</p>
-
-NAV API uses a two-layer authentication:
+</table><h2>API Authentication</h2>NAV API uses a two-layer authentication:
 <ol>
 <li><strong>Technical user credentials:</strong> Login/password pair created on the NAV portal</li>
 <li><strong>Request signature:</strong> HMAC-SHA512 hash of request data using the signature key</li>
@@ -1914,7 +1838,7 @@ NAV API uses a two-layer authentication:
     excerpt: `Step-by-step guide to NAV Online Számla registration, technical user setup, API authentication, and testing environment.`,
     content: `Registering for Hungary's NAV Online Számla requires an active Hungarian tax number (adószám), access to the NAV portal, and configuration of a technical user for API reporting. The setup process takes 1-3 business days and includes a test environment for validation before going live.
 
-<h2>Prerequisites</h2><p class="block-answer" data-answer="true">Prerequisites includes: Active adószám: Hungarian tax identification number (format: XXXXXXXX-Y-ZZ) NAV portal access: Ügyfélkapu (Government Gateway) credentials for the company's authorized representative</p><ul>
+<h2>Prerequisites</h2><ul>
 <li><strong>Active adószám:</strong> Hungarian tax identification number (format: XXXXXXXX-Y-ZZ)</li>
 <li><strong>NAV portal access:</strong> Ügyfélkapu (Government Gateway) credentials for the company's authorized representative</li>
 <li><strong>Invoicing software:</strong> System capable of generating NAV XML 3.0 and connecting to the API</li>
@@ -1938,7 +1862,7 @@ NAV API uses a two-layer authentication:
 
 Switch your invoicing software to the production API endpoint and begin real-time reporting.
 
-<h2>Managing Multiple Technical Users</h2><p class="block-answer" data-answer="true">Managing Multiple Technical Users includes: You can create multiple technical users for different software systems Each technical user has independent credentials and keys</p><ul>
+<h2>Managing Multiple Technical Users</h2><ul>
 <li>You can create multiple technical users for different software systems</li>
 <li>Each technical user has independent credentials and keys</li>
 <li>Permissions can be limited (e.g., reporting only, no query access)</li>
@@ -1974,19 +1898,17 @@ Switch your invoicing software to the production API endpoint and begin real-tim
     excerpt: `NAV penalties reach HUF 500,000 per unreported invoice. Understand penalty triggers, grace periods, and compliance strategies.`,
     content: `Hungary's NAV imposes penalties of HUF 500,000 (approximately €1,300) per invoice for failure to report or late reporting to the Online Számla system. With Hungary's 27% ÁFA rate — the highest in the EU — the tax stakes for compliance are significant. NAV's automated monitoring system cross-references reported data with ÁFA declarations, making detection of missing reports nearly certain.
 
-<h2>What Are the Specific NAV Penalty Amounts?</h2><p class="block-answer" data-answer="true">the Specific NAV Penalty Amounts includes: HUF 500,000 per invoice (approx.</p><ul>
+<h2>What Are the Specific NAV Penalty Amounts?</h2><ul>
 <li><strong>HUF 500,000 per invoice</strong> (approx. €1,300) for unreported or late-reported invoices</li>
 <li><strong>No cap specified:</strong> Penalties accumulate per invoice — 100 missing invoices = HUF 50,000,000 (€130,000)</li>
 <li><strong>Daily penalties:</strong> Possible for systematic, ongoing non-compliance</li>
 <li><strong>Enhanced ÁFA audit:</strong> Missing reports trigger comprehensive tax audits</li>
-</ul><h2>What Triggers NAV Enforcement?</h2><p class="block-answer" data-answer="true">Automated cross-referencing: NAV compares reported invoices against ÁFA declarations — gaps are flagged automatically Buyer-side reports: When a buyer reports input ÁFA from an invoice not found in the seller's reported data</p><ul>
+</ul><h2>What Triggers NAV Enforcement?</h2><ul>
 <li><strong>Automated cross-referencing:</strong> NAV compares reported invoices against ÁFA declarations — gaps are flagged automatically</li>
 <li><strong>Buyer-side reports:</strong> When a buyer reports input ÁFA from an invoice not found in the seller's reported data</li>
 <li><strong>System monitoring:</strong> NAV tracks reporting patterns and flags sudden drops in invoice volume</li>
 <li><strong>API error patterns:</strong> Repeated submission failures or error rates above thresholds</li>
-</ul><h2>Grace Period and First Offenses</h2><p class="block-answer" data-answer="true">Grace Period and First Offenses includes: First detection: Warning letter with requirement to comply within 15 days Second detection: Formal penalty assessment</p>
-
-NAV generally applies a graduated enforcement approach:
+</ul><h2>Grace Period and First Offenses</h2>NAV generally applies a graduated enforcement approach:
 <ol>
 <li><strong>First detection:</strong> Warning letter with requirement to comply within 15 days</li>
 <li><strong>Second detection:</strong> Formal penalty assessment</li>
@@ -1995,7 +1917,7 @@ NAV generally applies a graduated enforcement approach:
 
 However, this is discretionary — NAV can impose full penalties from the first offense in cases of deliberate non-compliance.
 
-<h2>How to Correct Reporting Errors</h2><p class="block-answer" data-answer="true">Modification (módosítás): Submit a modification report referencing the original invoice Cancellation (technikai érvénytelenítés): Cancel an incorrectly reported invoice in the system</p><ul>
+<h2>How to Correct Reporting Errors</h2><ul>
 <li><strong>Modification (módosítás):</strong> Submit a modification report referencing the original invoice</li>
 <li><strong>Cancellation (technikai érvénytelenítés):</strong> Cancel an incorrectly reported invoice in the system</li>
 <li><strong>Late submission:</strong> Submit the missing report — late reporting is better than non-reporting, though penalties may still apply</li>
@@ -2031,7 +1953,7 @@ However, this is discretionary — NAV can impose full penalties from the first 
     excerpt: `Foreign companies with Hungarian VAT must report to NAV Online Számla. Guide to registration, Ügyfélkapu access, and compliance.`,
     content: `Foreign companies registered for Hungarian ÁFA (VAT) must comply with NAV Online Számla real-time reporting requirements for all invoices with Hungarian VAT content. The registration process requires Ügyfélkapu (Government Gateway) access, which non-EU companies must obtain through a fiscal representative. Hungary's 27% standard ÁFA rate makes compliance particularly important for cost management.
 
-<h2>When Must Foreign Companies Report to NAV?</h2><p class="block-answer" data-answer="true">Hungarian ÁFA-registered: All invoices with Hungarian ÁFA must be reported to NAV Online Számla Fixed establishment in Hungary: Same obligations as Hungarian companies</p><ul>
+<h2>When Must Foreign Companies Report to NAV?</h2><ul>
 <li><strong>Hungarian ÁFA-registered:</strong> All invoices with Hungarian ÁFA must be reported to NAV Online Számla</li>
 <li><strong>Fixed establishment in Hungary:</strong> Same obligations as Hungarian companies</li>
 <li><strong>Not ÁFA-registered:</strong> No NAV reporting obligation — the Hungarian buyer handles ÁFA via reverse charge</li>

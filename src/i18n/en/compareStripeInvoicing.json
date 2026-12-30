@@ -1,7 +1,7 @@
 {
   "seo": {
-    "title": "Invoicemonk vs Stripe Invoicing: Pricing, Fees & Features (2026)",
-    "description": "Compare Invoicemonk and Stripe Invoicing for small business invoicing. Stripe charges 0.4–0.5% per invoice — Invoicemonk Pro is a flat $15/month with no per-invoice fees. See the full feature and pricing comparison."
+    "title": "Invoicemonk vs Stripe Invoicing (2026): Flat $15 vs 0.5%",
+    "description": "Stripe Invoicing charges 0.4–0.5% per invoice. Invoicemonk Pro is a flat $15/month with no per-invoice fees. See the full comparison."
   },
   "hero": {
     "title": "Invoicemonk vs Stripe Invoicing",
@@ -243,8 +243,8 @@
         "to": "/compare/best-free-invoicing-software"
       },
       {
-        "label": "Free Invoice Generator",
-        "to": "/free-invoice-generator"
+        "label": "Invoicemonk Invoicing",
+        "to": "/invoicing"
       }
     ]
   },

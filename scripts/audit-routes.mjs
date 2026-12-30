@@ -135,6 +135,25 @@ for (const redirect of vercel.redirects) {
   if (redirect.source === redirect.destination) failures.push(`redirect loop: ${redirect.source}`);
 }
 
+// A redirect whose destination has no prerendered page is a dead end: Googlebot
+// follows the 301 and lands on a 404, so the original URL reads as a soft 404
+// and the crawl is wasted. This is how three /free-invoice-generator redirects
+// were pointing at /en/free-invoice-generator — a route that renders
+// ExternalRedirect (null) and is deliberately not prerendered, so no dist/ page
+// ever existed for it. External destinations (the signup app) and
+// parameterised destinations cannot be resolved from the build output.
+for (const redirect of vercel.redirects) {
+  const { source, destination } = redirect;
+  if (!destination || !destination.startsWith('/')) continue;
+  if (destination.includes(':') || destination.includes('*')) continue;
+  const target = destination.split(/[?#]/)[0].replace(/\/$/, '');
+  if (!target) continue;
+  const html = path.join(root, 'dist', target.replace(/^\//, ''), 'index.html');
+  if (!fs.existsSync(html)) {
+    failures.push(`redirect dead end (destination is not prerendered): ${source} -> ${destination}`);
+  }
+}
+
 // Every legacy URL has to resolve in a single hop, or Googlebot burns two
 // round trips and consolidation crawls. Two shapes are rejected:
 //   - a redirect whose destination is itself a redirect source (a chain)

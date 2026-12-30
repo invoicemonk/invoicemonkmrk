@@ -5,9 +5,11 @@ export default function QuickBooksAlternatives() {
     <LLMComparisonPage
       slug="quickbooks-alternatives"
       seo={{
-        title: 'Best QuickBooks Alternatives in 2026 (Ranked and Compared)',
+        // Phase 4: last of the four identical "(Ranked and Compared)" titles.
+        // De-templated so the cluster stops looking like one page repeated.
+        title: 'QuickBooks Alternatives in 2026: 5 Tools, From $15/mo',
         description:
-          'Five QuickBooks alternatives compared on price, invoicing depth, receipt scanning and international compliance — with a clear "best for" label on each.',
+          'Most people leave QuickBooks over price, complexity or international work. Compare Invoicemonk, FreshBooks, Xero, Zoho Books and Wave.',
       }}
       breadcrumbLabel="QuickBooks alternatives"
       lastUpdated="Last updated August 2026"

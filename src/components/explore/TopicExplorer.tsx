@@ -11,7 +11,7 @@ import { Badge } from '@/components/ui/badge';
 import { Progress } from '@/components/ui/progress';
 import { cn } from '@/lib/utils';
 import { pillars } from '@/data/topicalMap';
-import { blogPosts } from '@/data/blogPosts';
+import { getPublishablePosts } from '@/data/blogPosts';
 import { getReadingProgress } from '@/hooks/useContentAnalytics';
 
 const iconMap: Record<string, React.ComponentType<{ className?: string }>> = { FileText, Wallet, Calculator, Shield, User, ClipboardList };
@@ -39,7 +39,7 @@ export function TopicExplorer() {
 
   const clusterPosts = useMemo(() => {
     if (!selectedPillar) return [];
-    return blogPosts.filter(post => {
+    return getPublishablePosts().filter(post => {
       const pillar = pillars.find(p => p.id === selectedPillar);
       if (!pillar) return false;
       return post.category === pillar.title || post.tags.some(tag => pillar.title.toLowerCase().includes(tag.toLowerCase()));
@@ -52,7 +52,7 @@ export function TopicExplorer() {
   };
 
   const getPillarProgress = (pillarId: string): number => {
-    const pillarPosts = blogPosts.filter(post => {
+    const pillarPosts = getPublishablePosts().filter(post => {
       const pillar = pillars.find(p => p.id === pillarId);
       if (!pillar) return false;
       return post.category === pillar.title;
@@ -171,7 +171,7 @@ export function TopicExplorer() {
                       )}
                       <div className="space-y-2">
                         {path.slugs.map((slug, index) => {
-                          const post = blogPosts.find(p => p.slug === slug);
+                          const post = getPublishablePosts().find(p => p.slug === slug);
                           const postProgress = readingProgress[slug] || 0;
                           const isComplete = postProgress >= 75;
                           if (!post) return null;

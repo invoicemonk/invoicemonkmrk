@@ -6,7 +6,7 @@
     <atom:link href="https://invoicemonk.com/rss.xml" rel="self" type="application/rss+xml" />
     <description>Mandate-compliant e-invoicing guides, compliance playbooks, and small-business invoicing how-tos from Invoicemonk.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 30 Aug 2026 16:24:40 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 05:05:51 GMT</lastBuildDate>
     <pubDate>Fri, 20 Nov 2026 00:00:00 GMT</pubDate>
     <item>
       <title>Common MyInvois Malaysia Errors and How to Fix Them: Validation, TIN Mismatches, Cancellation Windows, and QR Failures (2026)</title>
@@ -201,6 +201,22 @@
       <description>NRS Merchant-Buyer Solution playbook for Nigerian taxpayers: register, provision a signing credential, build the JSON payload, submit, and bind the IRN + QR to the buyer PDF.</description>
     </item>
     <item>
+      <title>Payment Reminder Email Samples: 12 Templates &amp; Quotes (2026)</title>
+      <link>https://invoicemonk.com/en/blog/payment-reminder-email-templates</link>
+      <guid isPermaLink="true">https://invoicemonk.com/en/blog/payment-reminder-email-templates</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Finance</category>
+      <description>Payment reminder email samples for every stage — before due, overdue, and final notice — plus subject lines, reminder quotes, an escalation timeline, and how to automate the sequence.</description>
+    </item>
+    <item>
+      <title>Invoice Terms &amp; Payment Terms: Examples, Wording, Templates (2026)</title>
+      <link>https://invoicemonk.com/en/blog/how-to-write-invoice-payment-terms</link>
+      <guid isPermaLink="true">https://invoicemonk.com/en/blog/how-to-write-invoice-payment-terms</guid>
+      <pubDate>Mon, 31 Aug 2026 00:00:00 GMT</pubDate>
+      <category>Invoicing and Billing Tips</category>
+      <description>Invoice payment terms explained with copy-paste examples and wording: Net 30, Net 15, due on receipt, 2/10 Net 30, deposits, and where to put terms on the invoice.</description>
+    </item>
+    <item>
       <title>Enterprise E-Invoicing in Europe Compared: Coverage, Integrations, ViDA-Readiness (2026)</title>
       <link>https://invoicemonk.com/en/blog/enterprise-e-invoicing-europe-comparison</link>
       <guid isPermaLink="true">https://invoicemonk.com/en/blog/enterprise-e-invoicing-europe-comparison</guid>
@@ -369,14 +385,6 @@
       <description>Saudi VAT-registered playbook: request a CSID, generate UBL 2.1 KSA-extension XML, apply XAdES signing, attach the TLV QR, and clear your first invoice through ZATCA Fatoora.</description>
     </item>
     <item>
-      <title>How to Choose an E-Invoicing Solution for France: PPF/PDP Buyer Checklist (2026)</title>
-      <link>https://invoicemonk.com/en/blog/france-e-invoicing-buyer-checklist</link>
-      <guid isPermaLink="true">https://invoicemonk.com/en/blog/france-e-invoicing-buyer-checklist</guid>
-      <pubDate>Sun, 14 Jun 2026 00:00:00 GMT</pubDate>
-      <category>E-Invoicing Compliance</category>
-      <description>A decision-grade checklist for French businesses evaluating PPF, PDP, or hybrid e-invoicing tools ahead of the September 2026 mandate. Twenty questions to ask any vendor — and the right answers.</description>
-    </item>
-    <item>
       <title>Automated Invoice Compliance &amp; Fraud Detection: What to Look For (2026)</title>
       <link>https://invoicemonk.com/en/blog/automated-invoice-compliance-fraud-detection</link>
       <guid isPermaLink="true">https://invoicemonk.com/en/blog/automated-invoice-compliance-fraud-detection</guid>
@@ -399,14 +407,6 @@
       <pubDate>Sun, 14 Jun 2026 00:00:00 GMT</pubDate>
       <category>Buyer Guides</category>
       <description>France, Germany, Belgium, Poland, and Spain all phase in mandatory e-invoicing across 2026–2028. Here are the platforms that automate the format conversion, clearance, and archive — and how Invoicemonk stacks up.</description>
-    </item>
-    <item>
-      <title>Desktop vs Cloud Invoicing Software for Freelancers (2026): Why Cloud Wins</title>
-      <link>https://invoicemonk.com/en/blog/desktop-vs-cloud-invoicing-software-freelancers</link>
-      <guid isPermaLink="true">https://invoicemonk.com/en/blog/desktop-vs-cloud-invoicing-software-freelancers</guid>
-      <pubDate>Sun, 14 Jun 2026 00:00:00 GMT</pubDate>
-      <category>Buyer Guides</category>
-      <description>Looking for desktop invoicing software for your freelance business? Here is why cloud-based tools beat desktop on compliance, mobility, and total cost — and what to use instead.</description>
     </item>
   </channel>
 </rss>

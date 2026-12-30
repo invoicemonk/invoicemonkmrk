@@ -5,9 +5,12 @@ export default function ZohoInvoiceAlternatives() {
     <LLMComparisonPage
       slug="zoho-invoice-alternatives"
       seo={{
-        title: 'Best Zoho Invoice Alternatives in 2026 (Ranked & Compared)',
+        // Phase 4: 14,554 impressions / 1 click. Same template title as
+        // freshbooks/quickbooks-alternatives and a 180-char description that
+        // truncated before the recommendation. The hook is the free-vs-paid trap.
+        title: 'Zoho Invoice Alternatives in 2026: 5 Tools, Free vs Paid',
         description:
-          'Zoho Invoice alternatives compared on price, invoice limits, multi-currency and e-invoicing compliance, with a "best for" label for each tool and a direct recommendation.',
+          'Zoho Invoice is free but single-user. Compare Invoicemonk, Zoho Books, FreshBooks and Wave on price, invoice limits, multi-currency and compliance.',
       }}
       breadcrumbLabel="Zoho Invoice alternatives"
       lastUpdated="Last updated August 2026"

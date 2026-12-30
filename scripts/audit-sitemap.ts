@@ -86,6 +86,19 @@ function main() {
   const blogSlugs = unique(blogFiles.flatMap(f => extractSlugsFromFile(`../src/data/${f}`)))
     .filter(s => !LEGACY_REDIRECTED_BLOG_SLUGS.has(s));
 
+  // countryCompliancePosts.ts builds its per-country slugs from template
+  // literals (`tax-compliant-invoice-${c.code}`), which the literal-slug
+  // extractor cannot see. Mirror scripts/generate-sitemap.ts and enumerate the
+  // one surviving template, otherwise the audit reports them as orphans now
+  // that they are finally listed in the sitemap.
+  const complianceSrc = fs.readFileSync(path.join(dataDir, 'countryCompliancePosts.ts'), 'utf-8');
+  for (const code of new Set(
+    [...complianceSrc.matchAll(/^\s{4}code:\s*'([a-z]{2})',$/gm)].map(m => m[1]),
+  )) {
+    const slug = `tax-compliant-invoice-${code}`;
+    if (!blogSlugs.includes(slug)) blogSlugs.push(slug);
+  }
+
   const sitemapBlogSlugs = unique((sitemap.match(/<loc>https:\/\/invoicemonk\.com\/en\/blog\/([^<]+)<\/loc>/g) || [])
     .map(m => { const s = m.match(/\/en\/blog\/([^<]+)/); return s ? s[1] : ''; })
     .filter(s => s && !s.startsWith('author/') && !s.startsWith('topic/')));

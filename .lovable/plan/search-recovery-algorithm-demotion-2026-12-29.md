@@ -64,14 +64,64 @@ So do **not** re-litigate titles, canonicals or SSR.
 - **Phase 1 (done, this change).** Ads out of article bodies: `BlogPost.tsx` renders plain
   prose again, `InArticleAd.tsx` deleted, and the `index.html` loader is gated so Auto Ads do
   not load on `/en/blog/<slug>` (index/topic/author and commercial pages keep theirs).
-- **Phase 2.** Content pruning and consolidation. From the Pages export, act on the click
-  tail: merge into the pillar page, rewrite to depth, or `noindex` and remove. Target a
-  defensible core instead of 427 URLs. Retire the templated bakes.
-- **Phase 3.** Finish the duplicate cleanup — `/us/` and `/ca/` first. Confirm in Coverage
-  that the 308s are being crawled and the legacy URLs are leaving the index.
-- **Phase 4.** `/en/compare/`: rewrite titles/snippets on pages with real impressions
-  (`freshbooks-alternatives` 32,745 impr / 1 click, `zoho-invoice-alternatives` 14,554 / 1,
-  `invoicemonk-vs-wave` 17,567 / 9) or drop the ones with none. Decide the `atoinvoice` page.
+- **Phase 2 (partly done).** The 81 "merge" verdicts from `docs/content-audit.md` are now
+  resolved: **75 thin mandate spin-offs consolidated** via 301 into the per-mandate page
+  (`firs-mbs-nigeria`, `kra-etims-kenya`, `zatca-phase-2`, `myinvois-malaysia`, `sef-brazil`,
+  `sdi-italy`, `gst-irn-india`, `mtd-uk`) or the `/en/e-invoicing` pillar when the
+  jurisdiction has no mandate page. Sitemap 544 → 469 URLs; prerender 701 → 622 pages.
+  **6 deliberately excluded** and left for a rewrite-to-depth instead: `italy-fatturapa-xml-format-guide`
+  (Phase 5 `fatturapa` 5.5), `india-hsn-sac-codes-invoice-guide`, `india-cgst-sgst-igst-explained`,
+  `uk-vat-flat-rate-scheme-invoicing`, `uk-cis-reverse-charge-invoicing`,
+  `best-automated-e-invoicing-software-eu-2026`.
+  **Phase 2 bake retirement — done.** `addBlockAnswers()` was inserting a *second copy*
+  of the lead paragraph under every question heading: 2,644 paragraphs across 22 files,
+  1,967 of them verbatim duplicates of the paragraph that followed and 677 machine
+  synthesized. All 2,644 were stripped from the data, the render call was removed from
+  `BlogPost.tsx`, and `scripts/bake-block-answers.ts` was deleted. The utility survives
+  only as the structural heuristic that `scripts/content-audit.ts` runs — it no longer
+  reaches a rendered page. `countryCompliancePosts.ts` generated 5 near-identical posts
+  per country from one `CountryConfig` (145 URLs, 37% of the published blog); Templates
+  2–6 were retired and the 116 slugs 301 within-country to `tax-compliant-invoice-{cc}`,
+  leaving one canonical page per country. The 29 survivors were also added to the
+  sitemap — the sitemap's literal-slug regex could never see template-literal slugs, so
+  those 145 had been live and prerendered but absent from the sitemap.
+  Net: prerender 622 → 506 pages, blog dirs 394 → 278, sitemap 469 → 498
+  (29 country pages finally listed, 116 retired).
+- **Phase 3 (in-repo part done).** The duplicate surface is now clean and guarded:
+  - `audit-routes.mjs` gained a **dead-end check** — any redirect whose destination has no
+    prerendered page fails the build. It immediately caught 3: `/free-invoice-generator`,
+    `-australia` and `-india` 301'd to `/en/free-invoice-generator`, which renders
+    `ExternalRedirect` (returns `null`) and is never prerendered, so no `dist/` page existed
+    — a redirect to a 404.
+  - All 11 retired generator URLs now 301 straight to the signup app (managed in
+    `legacy-url-rules.ts`, bare twins auto-emitted). 694 redirects, 0 dead ends.
+  - Removed the 3 internal links that pointed at that 404 (`blogPosts.ts` ×2 CTA anchors,
+    `blogPostsCluster9.ts` ×1) and repointed the 4 `getToolEntityMentions` schema entities
+    from the dead generator URL to `/en/invoicing`.
+  - Verified still correct: trailing slashes are 308'd at the edge
+    (`/:path((?!.*\.).*)/` → `/:path`), canonicals are non-slash and self-referencing, and
+    the 3 author pages plus the 2 deliberately retired pages are `noindex`.
+  - **Cannot be done from the repo — needs GSC.** See the runbook below.
+- **Phase 4 (titles/snippets done).** Rewrote title + meta description on **13 of 40**
+  `/en/compare/` pages, targeting the three with confirmed impressions
+  (`freshbooks-alternatives` 32,745 / 1 click, `invoicemonk-vs-wave` 17,567 / 9,
+  `zoho-invoice-alternatives` 14,554 / 1) plus the pages sharing their defects:
+  - The four `*-alternatives` pages carried one near-identical title template
+    ("Best X Alternatives in 2026 (Ranked and Compared)") — de-templated and given a
+    concrete hook in the title (client caps, free-vs-paid, `$15/mo`).
+  - Five `invoicemonk-vs-*` titles all ended "for International Freelancers" at 70–79
+    chars; all now differentiated and 52–59 chars.
+  - Descriptions were **169–246 chars, mean 175** — the payoff clause sat past Google's
+    ~155-char cut on every one. All 13 are now **122–149 chars**.
+  - The `atoinvoice` decision was already executed: that page is `noindex` (0.04% CTR at
+    position 4.47 on a navigational query).
+  - **Not done, and cannot be from the repo:** "drop the ones with none". Which of the
+    other 27 compare pages have zero impressions needs the Pages export — deleting blind
+    would risk removing pages that carry the last remaining clicks.
+  - Also noted but **not** touched: `COMPARE_REVIEWED` still says 2026-08-29 for every
+    compare page (≈4 months stale against the 60-day threshold in
+    `scripts/check-compare-freshness.ts`). Updating those dates without re-verifying the
+    facts would be a false freshness signal, so it is a content task, not a code task.
 - **Phase 5.** Concentrate on the two clusters with defensible positions: **e-invoicing
   compliance** (fatturapa 5.5, bir-freelancers 5.6, zügerfd 7.3, factur-x 7.6) and
   **invoice/payment terms** (`payment-reminder-email-templates` 576 clicks,
@@ -86,3 +136,28 @@ So do **not** re-litigate titles, canonicals or SSR.
 - Pages + Queries export with a **date comparison** (last 28d vs Sep 20–Oct 17). The 16-month
   aggregate shows what sums to the loss, not which pages lost it.
 - Crawl stats and the sitemap report (indexed count over time).
+
+## Phase 3 GSC runbook
+
+Everything in the repo is verified; these four checks are the ones that need the property
+open. Run them ~2 weeks after the Phase 2/3 deploy and again at 6 weeks.
+
+1. **Settings → Crawl stats → by response.** `3xx` should rise, `4xx` must not. A growing
+   "Other 4xx" means redirects are still landing on pages that do not exist — that is what
+   the new `audit-routes.mjs` dead-end check now blocks at build time.
+2. **Indexing → Pages.** Read the reason breakdown, not the total:
+   - *"Page with redirect"* rising and the legacy prefixes leaving the *"Duplicate without
+     user-selected canonical"* bucket = the 308s are being crawled, consolidation working.
+   - *"Duplicate without user-selected canonical"* flat for `/us/`, `/ca/`, `/blog/`,
+     `/au/`, `/ph/`, `/uk/`, `/de/`, `/es/` = the prefix rules are not being crawled yet.
+     Re-submit `sitemap.xml`; do not add more rules.
+   - *"Crawled – currently not indexed"* is the **quality** bucket. It will not move until
+     the Phase 2 pruning is re-crawled; judge it at the 6-week mark, not 2.
+3. **URL Inspection** on one URL per prefix —
+   `/us/blog/international-wire-transfer-fees-guide`, `/ca/blog/international-wire-transfer-fees-guide`,
+   `/blog/e-invoicing-india-gst-guide`, `/free-invoice-generator`. "Test live URL" must show
+   **301 → 200** in one hop. If it shows two hops or a 404, that is a regression of the
+   single-hop and dead-end guards.
+4. **Performance → Pages + Queries, date-compared.** Compare the last 28 days against the
+   Sep 20 – Oct 17 baseline (the 451-click/week peak), per cluster rather than sitewide.
+   The 16-month aggregate hides which pages lost the traffic; only the comparison shows it.

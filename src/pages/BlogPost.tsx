@@ -30,7 +30,6 @@ import { BreadcrumbSchema } from '@/components/seo/BreadcrumbSchema';
 import { FAQSchema } from '@/components/seo/FAQSchema';
 import { LearningResourceSchema } from '@/components/seo/LearningResourceSchema';
 import { enhanceInternalLinks } from '@/utils/enhanceLinks';
-import { addBlockAnswers } from '@/utils/blockAnswers';
 import { injectInlineCTAs } from '@/utils/inlineCTAs';
 import { useContentAnalytics } from '@/hooks/useContentAnalytics';
 import { linkGlossaryTermsInText } from '@/components/blog/GlossaryTermLink';
@@ -66,13 +65,15 @@ const BlogPost = () => {
   const lang = getLangPrefix(i18n.language);
   const post = slug ? getBlogPostBySlugTranslated(slug, lang) : undefined;
 
-  // Enhance links + AI block-answers + inline CTAs in post content (must be before early return)
+  // Enhance links + inline CTAs in post content (must be before early return).
+  // The addBlockAnswers() pass was removed: it inserted a second copy of the
+  // lead paragraph under every question heading, which rendered the same
+  // sentence twice in every section of all 243 posts. See utils/blockAnswers.ts.
   const enhancedContent = useMemo(() => {
     if (!post) return '';
     const { pillar: p } = getPostClusterInfo(post.slug);
     const lang = urlLang || 'en';
     let html = enhanceInternalLinks(post.content, lang);
-    html = addBlockAnswers(html);
     html = injectInlineCTAs(html, {
       pillarId: p?.id,
       lang,

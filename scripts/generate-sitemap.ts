@@ -346,6 +346,18 @@ function main() {
   helpSlugs.forEach(s => allPages.push({ path: `/help/${s}`, priority: 0.5, changefreq: 'monthly' }));
 
   const complianceSlugs = extractSlugs(path.join(__dirname, '../src/data/countryCompliancePosts.ts'), /slug:\s*['"][^'"]+['"]/g);
+  // The per-country compliance pages use template-literal slugs
+  // (`tax-compliant-invoice-${c.code}`), so the literal-slug regex above cannot
+  // see them — they were live and prerendered but absent from the sitemap.
+  // Since Phase 2 kept exactly one canonical page per country, enumerate it.
+  try {
+    const ccSrc = fs.readFileSync(path.join(__dirname, '../src/data/countryCompliancePosts.ts'), 'utf-8');
+    const codes = [...ccSrc.matchAll(/^\s{4}code:\s*'([a-z]{2})',$/gm)].map((m) => m[1]);
+    for (const code of [...new Set(codes)]) {
+      const slug = `tax-compliant-invoice-${code}`;
+      if (!complianceSlugs.includes(slug)) complianceSlugs.push(slug);
+    }
+  } catch { /* noop */ }
   scanDates(path.join(__dirname, '../src/data/countryCompliancePosts.ts'));
   console.log(`🏛️ ${complianceSlugs.length} compliance posts`);
   complianceSlugs

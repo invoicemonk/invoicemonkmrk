@@ -1,23 +1,24 @@
 /**
- * Block-Answer Renderer for AI-Search Optimization
+ * Block-Answer Analyser — RETIRED from rendering, kept for the content audit.
  *
- * Walks blog HTML and, for every <h2>/<h3> question heading, ensures the
- * first thing after the heading is a self-contained "block answer" paragraph
- * (≤ ~320 chars). This is the format Google AI Overviews / Perplexity /
- * ChatGPT extract verbatim.
+ * Background: this originally ran on every article at render time and inserted a
+ * `<p class="block-answer" data-answer="true">` paragraph under every question
+ * heading. The inserted text was almost always the *same sentence as the
+ * paragraph that followed it*, so every section rendered its lead sentence
+ * twice — 1,967 verbatim duplicates plus 677 machine-synthesized summaries
+ * across 2,644 paragraphs. It was also baked into the source data by
+ * scripts/bake-block-answers.ts (now deleted), so both the runtime pass and the
+ * baked copies had to be removed.
  *
- * Output marker: <p class="block-answer" data-answer="true">…</p>
+ * `addBlockAnswers()` is no longer called by BlogPost.tsx and nothing it returns
+ * reaches a rendered page. It survives because scripts/content-audit.ts uses it
+ * as a *structural* heuristic: "if this HTML were fed to it, would it find an
+ * answer-shaped opening under each question heading?" That drives the
+ * expand / merge / keep verdicts in docs/content-audit.md.
  *
- * Strategy:
- *  1. If the next paragraph is already a clean direct answer → wrap it.
- *  2. If the next element is a list/table/transition paragraph →
- *     synthesize a 1–2 sentence summary from the first list items
- *     or the first sentence of the next prose paragraph.
- *  3. If we can't produce a clean answer → leave the heading untouched
- *     (no fabrication).
- *
- * Pure string transformation. Idempotent (won't re-wrap an existing
- * .block-answer paragraph).
+ * Do not re-wire this into the render path. If answer-first formatting is
+ * wanted later, annotate the existing paragraph in place (add the class to the
+ * real lead paragraph) rather than inserting a second copy of it.
  */
 
 const QUESTION_STARTERS =

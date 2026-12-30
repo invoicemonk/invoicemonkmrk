@@ -114,8 +114,10 @@ export default function BestFreeInvoicingSoftware() {
   return (
     <Layout>
       <SEOHead
-        title="Best Free Invoicing Software for International Freelancers (2026) | Invoicemonk"
-        description="Compare the best genuinely free invoicing software for international freelancers in 2026 — Zoho Invoice, Invoice Ninja, Wave, PayPal, Stripe — with cross-border compliance gaps explained."
+        // Phase 4: 79-char title was truncated before "| Invoicemonk", and the
+        // 190-char description lost the compliance point past the cut.
+        title="Best Free Invoicing Software for International Freelancers (2026)"
+        description="Compare genuinely free invoicing software — Zoho Invoice, Invoice Ninja, Wave, PayPal, Stripe — and the cross-border compliance gaps each one leaves."
       />
       <FAQSchema items={faqs} />
       <BreadcrumbSchema items={[

@@ -197,7 +197,7 @@
     },
     {
       "source": "/en/blog/nigeria-invoice-tin-number",
-      "destination": "/en/blog/nigeria-vat-invoice-requirements",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
       "statusCode": 301
     },
     {
@@ -263,6 +263,1016 @@
     {
       "source": "/en/blog/multi-currency-accounting-guide",
       "destination": "/en/blog/multi-currency-accounting-small-business",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/nigeria-e-invoicing-timeline",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/kenya-vat-invoice-requirements",
+      "destination": "/en/e-invoicing/kra-etims-kenya",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/nigeria-tax-reform-acts-invoicing",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/nigeria-e-invoicing-penalties",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/romania-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/romania-cius-ro-xml-format-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/colombia-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/nigeria-peppol-firs",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/romania-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/nigeria-vat-invoice-requirements",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/mexico-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/kenya-how-to-generate-etims-invoice",
+      "destination": "/en/e-invoicing/kra-etims-kenya",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/romania-e-transport-compliance-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/kenya-etims-small-business-guide",
+      "destination": "/en/e-invoicing/kra-etims-kenya",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/colombia-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/hungary-nav-rtir-registration-setup",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/nigeria-invoice-irn-qr-code",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/hungary-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/hungary-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/colombia-e-invoicing-nota-credito-debito",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/mexico-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/spain-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/nigeria-e-invoicing-small-business",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/belgium-e-invoicing-small-business",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/spain-verifactu-invoicing-software-requirements",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/hungary-nav-online-szamla-xml-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/mexico-pac-provider-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/poland-ksef-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/italy-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing/sdi-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/saudi-zatca-penalties-non-compliance",
+      "destination": "/en/e-invoicing/zatca-phase-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/poland-ksef-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/mexico-cfdi-40-xml-requirements",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/belgium-e-invoicing-b2g-mercurius",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/colombia-documento-soporte-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/brazil-tax-reform-e-invoicing-impact",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/belgium-e-invoicing-tax-deduction",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/colombia-nomina-electronica-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/brazil-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/spain-sii-real-time-vat-reporting",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/mexico-cfdi-cancellation-rules",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/spain-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/spain-ticketbai-basque-country-invoicing",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/brazil-nfce-consumer-electronic-invoice",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/belgium-peppol-access-point-guide",
+      "destination": "/en/e-invoicing/peppol-eu",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/brazil-e-invoicing-digital-certificate",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/poland-ksef-registration-setup-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/poland-ksef-small-business-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/saudi-vat-invoice-requirements",
+      "destination": "/en/e-invoicing/zatca-phase-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/malaysia-myinvois-timeline-2024-2026",
+      "destination": "/en/e-invoicing/myinvois-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/brazil-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/spain-face-b2g-electronic-invoicing",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/romania-e-invoicing-anaf-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/saudi-e-invoice-xml-qr-requirements",
+      "destination": "/en/e-invoicing/zatca-phase-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/hungary-e-invoicing-nav-rtir-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/belgium-e-invoicing-penalties-vat-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/brazil-nfse-nacional-services-invoicing",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/italy-e-invoicing-regime-forfettario",
+      "destination": "/en/e-invoicing/sdi-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/belgium-peppol-technical-requirements",
+      "destination": "/en/e-invoicing/peppol-eu",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/brazil-nfe-xml-technical-requirements",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/italy-sdi-cross-border-e-invoicing",
+      "destination": "/en/e-invoicing/sdi-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/malaysia-e-invoice-technical-requirements",
+      "destination": "/en/e-invoicing/myinvois-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/colombia-e-invoicing-dian-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/france-e-invoicing-registration-small-business",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/france-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/malaysia-sst-invoice-requirements",
+      "destination": "/en/e-invoicing/myinvois-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/mexico-cfdi-complemento-pago-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/nigeria-firs-merchant-buyer-solution",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/italy-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing/sdi-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/poland-ksef-fa2-xml-schema-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/saudi-zatca-phase-2-integration",
+      "destination": "/en/e-invoicing/zatca-phase-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/france-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/spain-e-invoicing-verifactu-sii-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/france-e-invoicing-buyer-checklist",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/malaysia-small-business-myinvois-compliance",
+      "destination": "/en/e-invoicing/myinvois-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/brazil-e-invoicing-nfe-nfse-guide",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-ng",
+      "destination": "/en/blog/tax-compliant-invoice-ng",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-ng",
+      "destination": "/en/blog/tax-compliant-invoice-ng",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-ng",
+      "destination": "/en/blog/tax-compliant-invoice-ng",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-ng",
+      "destination": "/en/blog/tax-compliant-invoice-ng",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-us",
+      "destination": "/en/blog/tax-compliant-invoice-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-us",
+      "destination": "/en/blog/tax-compliant-invoice-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-us",
+      "destination": "/en/blog/tax-compliant-invoice-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-us",
+      "destination": "/en/blog/tax-compliant-invoice-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-uk",
+      "destination": "/en/blog/tax-compliant-invoice-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-uk",
+      "destination": "/en/blog/tax-compliant-invoice-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-uk",
+      "destination": "/en/blog/tax-compliant-invoice-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-uk",
+      "destination": "/en/blog/tax-compliant-invoice-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-ca",
+      "destination": "/en/blog/tax-compliant-invoice-ca",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-ca",
+      "destination": "/en/blog/tax-compliant-invoice-ca",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-ca",
+      "destination": "/en/blog/tax-compliant-invoice-ca",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-ca",
+      "destination": "/en/blog/tax-compliant-invoice-ca",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-au",
+      "destination": "/en/blog/tax-compliant-invoice-au",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-au",
+      "destination": "/en/blog/tax-compliant-invoice-au",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-au",
+      "destination": "/en/blog/tax-compliant-invoice-au",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-au",
+      "destination": "/en/blog/tax-compliant-invoice-au",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-gh",
+      "destination": "/en/blog/tax-compliant-invoice-gh",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-gh",
+      "destination": "/en/blog/tax-compliant-invoice-gh",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-gh",
+      "destination": "/en/blog/tax-compliant-invoice-gh",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-gh",
+      "destination": "/en/blog/tax-compliant-invoice-gh",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-ke",
+      "destination": "/en/blog/tax-compliant-invoice-ke",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-ke",
+      "destination": "/en/blog/tax-compliant-invoice-ke",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-ke",
+      "destination": "/en/blog/tax-compliant-invoice-ke",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-ke",
+      "destination": "/en/blog/tax-compliant-invoice-ke",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-za",
+      "destination": "/en/blog/tax-compliant-invoice-za",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-za",
+      "destination": "/en/blog/tax-compliant-invoice-za",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-za",
+      "destination": "/en/blog/tax-compliant-invoice-za",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-za",
+      "destination": "/en/blog/tax-compliant-invoice-za",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-ro",
+      "destination": "/en/blog/tax-compliant-invoice-ro",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-ro",
+      "destination": "/en/blog/tax-compliant-invoice-ro",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-ro",
+      "destination": "/en/blog/tax-compliant-invoice-ro",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-ro",
+      "destination": "/en/blog/tax-compliant-invoice-ro",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-hu",
+      "destination": "/en/blog/tax-compliant-invoice-hu",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-hu",
+      "destination": "/en/blog/tax-compliant-invoice-hu",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-hu",
+      "destination": "/en/blog/tax-compliant-invoice-hu",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-hu",
+      "destination": "/en/blog/tax-compliant-invoice-hu",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-rs",
+      "destination": "/en/blog/tax-compliant-invoice-rs",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-rs",
+      "destination": "/en/blog/tax-compliant-invoice-rs",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-rs",
+      "destination": "/en/blog/tax-compliant-invoice-rs",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-rs",
+      "destination": "/en/blog/tax-compliant-invoice-rs",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-pl",
+      "destination": "/en/blog/tax-compliant-invoice-pl",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-pl",
+      "destination": "/en/blog/tax-compliant-invoice-pl",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-pl",
+      "destination": "/en/blog/tax-compliant-invoice-pl",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-pl",
+      "destination": "/en/blog/tax-compliant-invoice-pl",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-it",
+      "destination": "/en/blog/tax-compliant-invoice-it",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-it",
+      "destination": "/en/blog/tax-compliant-invoice-it",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-it",
+      "destination": "/en/blog/tax-compliant-invoice-it",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-it",
+      "destination": "/en/blog/tax-compliant-invoice-it",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-bg",
+      "destination": "/en/blog/tax-compliant-invoice-bg",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-bg",
+      "destination": "/en/blog/tax-compliant-invoice-bg",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-bg",
+      "destination": "/en/blog/tax-compliant-invoice-bg",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-bg",
+      "destination": "/en/blog/tax-compliant-invoice-bg",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-sa",
+      "destination": "/en/blog/tax-compliant-invoice-sa",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-sa",
+      "destination": "/en/blog/tax-compliant-invoice-sa",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-sa",
+      "destination": "/en/blog/tax-compliant-invoice-sa",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-sa",
+      "destination": "/en/blog/tax-compliant-invoice-sa",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-my",
+      "destination": "/en/blog/tax-compliant-invoice-my",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-my",
+      "destination": "/en/blog/tax-compliant-invoice-my",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-my",
+      "destination": "/en/blog/tax-compliant-invoice-my",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-my",
+      "destination": "/en/blog/tax-compliant-invoice-my",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-fr",
+      "destination": "/en/blog/tax-compliant-invoice-fr",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-fr",
+      "destination": "/en/blog/tax-compliant-invoice-fr",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-fr",
+      "destination": "/en/blog/tax-compliant-invoice-fr",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-fr",
+      "destination": "/en/blog/tax-compliant-invoice-fr",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-be",
+      "destination": "/en/blog/tax-compliant-invoice-be",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-be",
+      "destination": "/en/blog/tax-compliant-invoice-be",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-be",
+      "destination": "/en/blog/tax-compliant-invoice-be",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-be",
+      "destination": "/en/blog/tax-compliant-invoice-be",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-br",
+      "destination": "/en/blog/tax-compliant-invoice-br",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-br",
+      "destination": "/en/blog/tax-compliant-invoice-br",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-br",
+      "destination": "/en/blog/tax-compliant-invoice-br",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-br",
+      "destination": "/en/blog/tax-compliant-invoice-br",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-es",
+      "destination": "/en/blog/tax-compliant-invoice-es",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-es",
+      "destination": "/en/blog/tax-compliant-invoice-es",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-es",
+      "destination": "/en/blog/tax-compliant-invoice-es",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-es",
+      "destination": "/en/blog/tax-compliant-invoice-es",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-mx",
+      "destination": "/en/blog/tax-compliant-invoice-mx",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-mx",
+      "destination": "/en/blog/tax-compliant-invoice-mx",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-mx",
+      "destination": "/en/blog/tax-compliant-invoice-mx",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-mx",
+      "destination": "/en/blog/tax-compliant-invoice-mx",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-co",
+      "destination": "/en/blog/tax-compliant-invoice-co",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-co",
+      "destination": "/en/blog/tax-compliant-invoice-co",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-co",
+      "destination": "/en/blog/tax-compliant-invoice-co",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-co",
+      "destination": "/en/blog/tax-compliant-invoice-co",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-cl",
+      "destination": "/en/blog/tax-compliant-invoice-cl",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-cl",
+      "destination": "/en/blog/tax-compliant-invoice-cl",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-cl",
+      "destination": "/en/blog/tax-compliant-invoice-cl",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-cl",
+      "destination": "/en/blog/tax-compliant-invoice-cl",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-al",
+      "destination": "/en/blog/tax-compliant-invoice-al",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-al",
+      "destination": "/en/blog/tax-compliant-invoice-al",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-al",
+      "destination": "/en/blog/tax-compliant-invoice-al",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-al",
+      "destination": "/en/blog/tax-compliant-invoice-al",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-tz",
+      "destination": "/en/blog/tax-compliant-invoice-tz",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-tz",
+      "destination": "/en/blog/tax-compliant-invoice-tz",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-tz",
+      "destination": "/en/blog/tax-compliant-invoice-tz",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-tz",
+      "destination": "/en/blog/tax-compliant-invoice-tz",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-ug",
+      "destination": "/en/blog/tax-compliant-invoice-ug",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-ug",
+      "destination": "/en/blog/tax-compliant-invoice-ug",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-ug",
+      "destination": "/en/blog/tax-compliant-invoice-ug",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-ug",
+      "destination": "/en/blog/tax-compliant-invoice-ug",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-rw",
+      "destination": "/en/blog/tax-compliant-invoice-rw",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-rw",
+      "destination": "/en/blog/tax-compliant-invoice-rw",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-rw",
+      "destination": "/en/blog/tax-compliant-invoice-rw",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-rw",
+      "destination": "/en/blog/tax-compliant-invoice-rw",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-sn",
+      "destination": "/en/blog/tax-compliant-invoice-sn",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-sn",
+      "destination": "/en/blog/tax-compliant-invoice-sn",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-sn",
+      "destination": "/en/blog/tax-compliant-invoice-sn",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-sn",
+      "destination": "/en/blog/tax-compliant-invoice-sn",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/vat-invoice-format-ci",
+      "destination": "/en/blog/tax-compliant-invoice-ci",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-vat-registration-ci",
+      "destination": "/en/blog/tax-compliant-invoice-ci",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/invoice-clients-in-ci",
+      "destination": "/en/blog/tax-compliant-invoice-ci",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/freelancer-tax-mistakes-ci",
+      "destination": "/en/blog/tax-compliant-invoice-ci",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-australia",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-india",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-nigeria",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-kenya",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-uk",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-saudi-arabia",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-malaysia",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-canada",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-ghana",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/free-invoice-generator-south-africa",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
       "statusCode": 301
     },
     {
@@ -337,7 +1347,7 @@
     },
     {
       "source": "/blog/nigeria-invoice-tin-number",
-      "destination": "/en/blog/nigeria-vat-invoice-requirements",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
       "statusCode": 301
     },
     {
@@ -398,6 +1408,1116 @@
     {
       "source": "/blog/multi-currency-accounting-guide",
       "destination": "/en/blog/multi-currency-accounting-small-business",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nigeria-e-invoicing-timeline",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/kenya-vat-invoice-requirements",
+      "destination": "/en/e-invoicing/kra-etims-kenya",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nigeria-tax-reform-acts-invoicing",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nigeria-e-invoicing-penalties",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/romania-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/romania-cius-ro-xml-format-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/colombia-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nigeria-peppol-firs",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/romania-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nigeria-vat-invoice-requirements",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mexico-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/kenya-how-to-generate-etims-invoice",
+      "destination": "/en/e-invoicing/kra-etims-kenya",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/romania-e-transport-compliance-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/kenya-etims-small-business-guide",
+      "destination": "/en/e-invoicing/kra-etims-kenya",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/colombia-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/hungary-nav-rtir-registration-setup",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nigeria-invoice-irn-qr-code",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/hungary-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/hungary-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/colombia-e-invoicing-nota-credito-debito",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mexico-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/spain-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nigeria-e-invoicing-small-business",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/belgium-e-invoicing-small-business",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/spain-verifactu-invoicing-software-requirements",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/hungary-nav-online-szamla-xml-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mexico-pac-provider-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/poland-ksef-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/italy-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing/sdi-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saudi-zatca-penalties-non-compliance",
+      "destination": "/en/e-invoicing/zatca-phase-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/poland-ksef-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mexico-cfdi-40-xml-requirements",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/belgium-e-invoicing-b2g-mercurius",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/colombia-documento-soporte-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/brazil-tax-reform-e-invoicing-impact",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/belgium-e-invoicing-tax-deduction",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/colombia-nomina-electronica-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/brazil-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/spain-sii-real-time-vat-reporting",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mexico-cfdi-cancellation-rules",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/spain-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/spain-ticketbai-basque-country-invoicing",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/brazil-nfce-consumer-electronic-invoice",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/belgium-peppol-access-point-guide",
+      "destination": "/en/e-invoicing/peppol-eu",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/brazil-e-invoicing-digital-certificate",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/poland-ksef-registration-setup-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/poland-ksef-small-business-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saudi-vat-invoice-requirements",
+      "destination": "/en/e-invoicing/zatca-phase-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/malaysia-myinvois-timeline-2024-2026",
+      "destination": "/en/e-invoicing/myinvois-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/brazil-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/spain-face-b2g-electronic-invoicing",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/romania-e-invoicing-anaf-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saudi-e-invoice-xml-qr-requirements",
+      "destination": "/en/e-invoicing/zatca-phase-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/hungary-e-invoicing-nav-rtir-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/belgium-e-invoicing-penalties-vat-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/brazil-nfse-nacional-services-invoicing",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/italy-e-invoicing-regime-forfettario",
+      "destination": "/en/e-invoicing/sdi-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/belgium-peppol-technical-requirements",
+      "destination": "/en/e-invoicing/peppol-eu",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/brazil-nfe-xml-technical-requirements",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/italy-sdi-cross-border-e-invoicing",
+      "destination": "/en/e-invoicing/sdi-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/malaysia-e-invoice-technical-requirements",
+      "destination": "/en/e-invoicing/myinvois-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/colombia-e-invoicing-dian-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/france-e-invoicing-registration-small-business",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/france-e-invoicing-penalties-compliance",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/malaysia-sst-invoice-requirements",
+      "destination": "/en/e-invoicing/myinvois-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/mexico-cfdi-complemento-pago-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/nigeria-firs-merchant-buyer-solution",
+      "destination": "/en/e-invoicing/firs-mbs-nigeria",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/italy-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing/sdi-italy",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/poland-ksef-fa2-xml-schema-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/saudi-zatca-phase-2-integration",
+      "destination": "/en/e-invoicing/zatca-phase-2",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/france-e-invoicing-foreign-companies",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/spain-e-invoicing-verifactu-sii-guide",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/france-e-invoicing-buyer-checklist",
+      "destination": "/en/e-invoicing",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/malaysia-small-business-myinvois-compliance",
+      "destination": "/en/e-invoicing/myinvois-malaysia",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/brazil-e-invoicing-nfe-nfse-guide",
+      "destination": "/en/e-invoicing/sef-brazil",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-ng",
+      "destination": "/en/blog/tax-compliant-invoice-ng",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-ng",
+      "destination": "/en/blog/tax-compliant-invoice-ng",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-ng",
+      "destination": "/en/blog/tax-compliant-invoice-ng",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-ng",
+      "destination": "/en/blog/tax-compliant-invoice-ng",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-us",
+      "destination": "/en/blog/tax-compliant-invoice-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-us",
+      "destination": "/en/blog/tax-compliant-invoice-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-us",
+      "destination": "/en/blog/tax-compliant-invoice-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-us",
+      "destination": "/en/blog/tax-compliant-invoice-us",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-uk",
+      "destination": "/en/blog/tax-compliant-invoice-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-uk",
+      "destination": "/en/blog/tax-compliant-invoice-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-uk",
+      "destination": "/en/blog/tax-compliant-invoice-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-uk",
+      "destination": "/en/blog/tax-compliant-invoice-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-ca",
+      "destination": "/en/blog/tax-compliant-invoice-ca",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-ca",
+      "destination": "/en/blog/tax-compliant-invoice-ca",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-ca",
+      "destination": "/en/blog/tax-compliant-invoice-ca",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-ca",
+      "destination": "/en/blog/tax-compliant-invoice-ca",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-au",
+      "destination": "/en/blog/tax-compliant-invoice-au",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-au",
+      "destination": "/en/blog/tax-compliant-invoice-au",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-au",
+      "destination": "/en/blog/tax-compliant-invoice-au",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-au",
+      "destination": "/en/blog/tax-compliant-invoice-au",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-gh",
+      "destination": "/en/blog/tax-compliant-invoice-gh",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-gh",
+      "destination": "/en/blog/tax-compliant-invoice-gh",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-gh",
+      "destination": "/en/blog/tax-compliant-invoice-gh",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-gh",
+      "destination": "/en/blog/tax-compliant-invoice-gh",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-ke",
+      "destination": "/en/blog/tax-compliant-invoice-ke",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-ke",
+      "destination": "/en/blog/tax-compliant-invoice-ke",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-ke",
+      "destination": "/en/blog/tax-compliant-invoice-ke",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-ke",
+      "destination": "/en/blog/tax-compliant-invoice-ke",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-za",
+      "destination": "/en/blog/tax-compliant-invoice-za",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-za",
+      "destination": "/en/blog/tax-compliant-invoice-za",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-za",
+      "destination": "/en/blog/tax-compliant-invoice-za",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-za",
+      "destination": "/en/blog/tax-compliant-invoice-za",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-ro",
+      "destination": "/en/blog/tax-compliant-invoice-ro",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-ro",
+      "destination": "/en/blog/tax-compliant-invoice-ro",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-ro",
+      "destination": "/en/blog/tax-compliant-invoice-ro",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-ro",
+      "destination": "/en/blog/tax-compliant-invoice-ro",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-hu",
+      "destination": "/en/blog/tax-compliant-invoice-hu",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-hu",
+      "destination": "/en/blog/tax-compliant-invoice-hu",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-hu",
+      "destination": "/en/blog/tax-compliant-invoice-hu",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-hu",
+      "destination": "/en/blog/tax-compliant-invoice-hu",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-rs",
+      "destination": "/en/blog/tax-compliant-invoice-rs",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-rs",
+      "destination": "/en/blog/tax-compliant-invoice-rs",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-rs",
+      "destination": "/en/blog/tax-compliant-invoice-rs",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-rs",
+      "destination": "/en/blog/tax-compliant-invoice-rs",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-pl",
+      "destination": "/en/blog/tax-compliant-invoice-pl",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-pl",
+      "destination": "/en/blog/tax-compliant-invoice-pl",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-pl",
+      "destination": "/en/blog/tax-compliant-invoice-pl",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-pl",
+      "destination": "/en/blog/tax-compliant-invoice-pl",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-it",
+      "destination": "/en/blog/tax-compliant-invoice-it",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-it",
+      "destination": "/en/blog/tax-compliant-invoice-it",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-it",
+      "destination": "/en/blog/tax-compliant-invoice-it",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-it",
+      "destination": "/en/blog/tax-compliant-invoice-it",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-bg",
+      "destination": "/en/blog/tax-compliant-invoice-bg",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-bg",
+      "destination": "/en/blog/tax-compliant-invoice-bg",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-bg",
+      "destination": "/en/blog/tax-compliant-invoice-bg",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-bg",
+      "destination": "/en/blog/tax-compliant-invoice-bg",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-sa",
+      "destination": "/en/blog/tax-compliant-invoice-sa",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-sa",
+      "destination": "/en/blog/tax-compliant-invoice-sa",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-sa",
+      "destination": "/en/blog/tax-compliant-invoice-sa",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-sa",
+      "destination": "/en/blog/tax-compliant-invoice-sa",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-my",
+      "destination": "/en/blog/tax-compliant-invoice-my",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-my",
+      "destination": "/en/blog/tax-compliant-invoice-my",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-my",
+      "destination": "/en/blog/tax-compliant-invoice-my",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-my",
+      "destination": "/en/blog/tax-compliant-invoice-my",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-fr",
+      "destination": "/en/blog/tax-compliant-invoice-fr",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-fr",
+      "destination": "/en/blog/tax-compliant-invoice-fr",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-fr",
+      "destination": "/en/blog/tax-compliant-invoice-fr",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-fr",
+      "destination": "/en/blog/tax-compliant-invoice-fr",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-be",
+      "destination": "/en/blog/tax-compliant-invoice-be",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-be",
+      "destination": "/en/blog/tax-compliant-invoice-be",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-be",
+      "destination": "/en/blog/tax-compliant-invoice-be",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-be",
+      "destination": "/en/blog/tax-compliant-invoice-be",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-br",
+      "destination": "/en/blog/tax-compliant-invoice-br",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-br",
+      "destination": "/en/blog/tax-compliant-invoice-br",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-br",
+      "destination": "/en/blog/tax-compliant-invoice-br",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-br",
+      "destination": "/en/blog/tax-compliant-invoice-br",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-es",
+      "destination": "/en/blog/tax-compliant-invoice-es",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-es",
+      "destination": "/en/blog/tax-compliant-invoice-es",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-es",
+      "destination": "/en/blog/tax-compliant-invoice-es",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-es",
+      "destination": "/en/blog/tax-compliant-invoice-es",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-mx",
+      "destination": "/en/blog/tax-compliant-invoice-mx",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-mx",
+      "destination": "/en/blog/tax-compliant-invoice-mx",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-mx",
+      "destination": "/en/blog/tax-compliant-invoice-mx",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-mx",
+      "destination": "/en/blog/tax-compliant-invoice-mx",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-co",
+      "destination": "/en/blog/tax-compliant-invoice-co",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-co",
+      "destination": "/en/blog/tax-compliant-invoice-co",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-co",
+      "destination": "/en/blog/tax-compliant-invoice-co",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-co",
+      "destination": "/en/blog/tax-compliant-invoice-co",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-cl",
+      "destination": "/en/blog/tax-compliant-invoice-cl",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-cl",
+      "destination": "/en/blog/tax-compliant-invoice-cl",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-cl",
+      "destination": "/en/blog/tax-compliant-invoice-cl",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-cl",
+      "destination": "/en/blog/tax-compliant-invoice-cl",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-al",
+      "destination": "/en/blog/tax-compliant-invoice-al",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-al",
+      "destination": "/en/blog/tax-compliant-invoice-al",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-al",
+      "destination": "/en/blog/tax-compliant-invoice-al",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-al",
+      "destination": "/en/blog/tax-compliant-invoice-al",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-tz",
+      "destination": "/en/blog/tax-compliant-invoice-tz",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-tz",
+      "destination": "/en/blog/tax-compliant-invoice-tz",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-tz",
+      "destination": "/en/blog/tax-compliant-invoice-tz",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-tz",
+      "destination": "/en/blog/tax-compliant-invoice-tz",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-ug",
+      "destination": "/en/blog/tax-compliant-invoice-ug",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-ug",
+      "destination": "/en/blog/tax-compliant-invoice-ug",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-ug",
+      "destination": "/en/blog/tax-compliant-invoice-ug",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-ug",
+      "destination": "/en/blog/tax-compliant-invoice-ug",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-rw",
+      "destination": "/en/blog/tax-compliant-invoice-rw",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-rw",
+      "destination": "/en/blog/tax-compliant-invoice-rw",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-rw",
+      "destination": "/en/blog/tax-compliant-invoice-rw",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-rw",
+      "destination": "/en/blog/tax-compliant-invoice-rw",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-sn",
+      "destination": "/en/blog/tax-compliant-invoice-sn",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-sn",
+      "destination": "/en/blog/tax-compliant-invoice-sn",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-sn",
+      "destination": "/en/blog/tax-compliant-invoice-sn",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-sn",
+      "destination": "/en/blog/tax-compliant-invoice-sn",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/vat-invoice-format-ci",
+      "destination": "/en/blog/tax-compliant-invoice-ci",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-vat-registration-ci",
+      "destination": "/en/blog/tax-compliant-invoice-ci",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/invoice-clients-in-ci",
+      "destination": "/en/blog/tax-compliant-invoice-ci",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/freelancer-tax-mistakes-ci",
+      "destination": "/en/blog/tax-compliant-invoice-ci",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-australia",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-india",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-nigeria",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-kenya",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-uk",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-saudi-arabia",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-malaysia",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-canada",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-ghana",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-invoice-generator-south-africa",
+      "destination": "https://app.invoicemonk.com/signup?utm_source=retired_generator&utm_medium=redirect&utm_campaign=fig_removed",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/top-10-freelance-websites",
+      "destination": "/en/blog/finding-your-first-freelance-clients",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/how-to-become-a-good-graphic-designer",
+      "destination": "/en/blog/pricing-your-freelance-services",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/small-business-marketing-101-a-guide-to-growth",
+      "destination": "/en/blog/client-retention-strategies",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/top-10-lucrative-business-ideas-with-small-capital",
+      "destination": "/en/blog/freelancer-business-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/impact-of-fintech-on-business-growth",
+      "destination": "/en/blog/mobile-payment-options-for-small-business",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/savings-and-investment-on-alat-how-it-works",
+      "destination": "/en/blog/cash-flow-forecasting-for-freelancers",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/diy-small-business-accounting",
+      "destination": "/en/blog/small-business-accounting-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/understanding-financial-reports-small-business",
+      "destination": "/en/blog/financial-reports-every-business-needs",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/what-is-an-invoice-definition-guide",
+      "destination": "/en/blog/what-is-an-invoice-definition",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/the-10-best-personal-finance-blogs-in-the-us-uk-and-canada-that-will-transform-your-money-management",
+      "destination": "/en/blog/the-10-best-personal-finance-blogs",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/small-business-accounting-basics",
+      "destination": "/en/blog/small-business-accounting-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/small-business-accounting-for-owners",
+      "destination": "/en/blog/small-business-accounting-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/the-basics-of-small-business-accounting",
+      "destination": "/en/blog/small-business-accounting-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/simple-accounting-for-small-business-beginners",
+      "destination": "/en/blog/small-business-accounting-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/payment-terms-comparison-net-30-vs-net-15",
+      "destination": "/en/blog/how-to-write-invoice-payment-terms",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/e-invoicing-india-gst-guide",
+      "destination": "/en/blog/gst-irn-india-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/e-invoicing-malaysia-myinvois-guide",
+      "destination": "/en/blog/myinvois-malaysia-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/e-invoicing-saudi-zatca-guide",
+      "destination": "/en/blog/zatca-phase-2-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/e-invoicing-nigeria-firs-guide",
+      "destination": "/en/blog/firs-mbs-nigeria-explained",
+      "statusCode": 301
+    },
+    {
+      "source": "/en/blog/e-invoicing-kenya-etims",
+      "destination": "/en/blog/kra-etims-kenya-explained",
       "statusCode": 301
     },
     {
@@ -862,11 +2982,6 @@
       "permanent": true
     },
     {
-      "source": "/free-invoice-generator",
-      "destination": "/en/free-invoice-generator",
-      "permanent": true
-    },
-    {
       "source": "/best-invoicing-software",
       "destination": "/en/best-invoicing-software",
       "permanent": true
@@ -909,16 +3024,6 @@
     {
       "source": "/legal/sla",
       "destination": "/en/legal/sla",
-      "permanent": true
-    },
-    {
-      "source": "/free-invoice-generator-australia",
-      "destination": "/en/free-invoice-generator-australia",
-      "permanent": true
-    },
-    {
-      "source": "/free-invoice-generator-india",
-      "destination": "/en/free-invoice-generator-india",
       "permanent": true
     },
     {
@@ -1049,36 +3154,6 @@
     {
       "source": "/:page(blog|guides|help|glossary|explore|tools|pricing|about|contact|compliance|developer|why-invoicemonk|best-invoicing-software|client-management|partner-program|freelancers|consultants|contractors|agencies|photographers|lawyers|accountants|ecommerce|creatives|small-businesses|invoicing|expenses|payments|accounting|estimates|receipts|mobile)",
       "destination": "/en/:page",
-      "statusCode": 301
-    },
-    {
-      "source": "/en/blog/top-10-freelance-websites",
-      "destination": "/en/blog/finding-your-first-freelance-clients",
-      "statusCode": 301
-    },
-    {
-      "source": "/en/blog/how-to-become-a-good-graphic-designer",
-      "destination": "/en/blog/pricing-your-freelance-services",
-      "statusCode": 301
-    },
-    {
-      "source": "/en/blog/small-business-marketing-101-a-guide-to-growth",
-      "destination": "/en/blog/client-retention-strategies",
-      "statusCode": 301
-    },
-    {
-      "source": "/en/blog/top-10-lucrative-business-ideas-with-small-capital",
-      "destination": "/en/blog/freelancer-business-guide",
-      "statusCode": 301
-    },
-    {
-      "source": "/en/blog/impact-of-fintech-on-business-growth",
-      "destination": "/en/blog/mobile-payment-options-for-small-business",
-      "statusCode": 301
-    },
-    {
-      "source": "/en/blog/savings-and-investment-on-alat-how-it-works",
-      "destination": "/en/blog/cash-flow-forecasting-for-freelancers",
       "statusCode": 301
     },
     {

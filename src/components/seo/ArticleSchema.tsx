@@ -178,7 +178,10 @@ export function ArticleSchema({
     };
     schema.speakable = {
       "@type": "SpeakableSpecification",
-      "cssSelector": ["article h1", "article h2", "[data-answer=\"true\"]", "article .block-answer"]
+      // The .block-answer / [data-answer] selectors were dropped with the
+      // block-answer pass (Phase 2): nothing matches them any more, and a
+      // speakable spec pointing at absent elements is a dead declaration.
+      "cssSelector": ["article h1", "article h2", "article p:first-of-type"]
     };
     schema.learningResourceType = speakableType[clusterType];
   }

@@ -63,8 +63,10 @@ export default function WaveAlternatives() {
   return (
     <Layout>
       <SEOHead
-        title="Best Wave Alternatives in 2026 — Top 4 Free & Paid Options Compared"
-        description="Looking for a Wave alternative? Compare Invoicemonk, FreshBooks, Zoho Invoice, and QuickBooks — free and paid options for freelancers and small businesses."
+        // Phase 4: 71-char title was cut before "Compared"; the description led
+        // with "Looking for a Wave alternative?" instead of the reason to switch.
+        title="Wave Alternatives in 2026: 4 Tools Compared, Free & Paid"
+        description="Wave serves only the US and Canada. Compare Invoicemonk, FreshBooks, Zoho Invoice and QuickBooks Self-Employed on price, currency and compliance."
       />
       <FAQSchema items={faqs} />
       <BreadcrumbSchema items={[

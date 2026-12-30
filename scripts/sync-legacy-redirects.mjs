@@ -29,9 +29,24 @@ for (const { source: from, destination, statusCode } of explicit) {
   twins.push({ source: bare, destination, statusCode });
 }
 
+/**
+ * The mirror case. A rule declared only in its bare `blog/<slug>` form leaves
+ * `/en/blog/<slug>` answering 200 with a client-side <Navigate>, which is a
+ * soft redirect — Googlebot has to render the SPA to discover it. Emit the
+ * `/en/` twin so the canonical path gets a real 301. Same exclusions as above.
+ */
+const enTwins = [];
+for (const { source: from, destination, statusCode } of explicit) {
+  if (!/^\/blog\/[^/:*]+$/.test(from)) continue;
+  const canonical = `/en${from}`;
+  if (canonical === destination) continue;
+  if (explicitSources.has(canonical)) continue;
+  enTwins.push({ source: canonical, destination, statusCode });
+}
+
 // One source can only appear once; the explicit rule always wins over a twin.
 const seen = new Set();
-const redirects = [...explicit, ...twins].filter((rule) => {
+const redirects = [...explicit, ...twins, ...enTwins].filter((rule) => {
   if (seen.has(rule.source)) return false;
   seen.add(rule.source);
   return true;
@@ -43,5 +58,5 @@ const managedSources = new Set(redirects.map((rule) => rule.source));
 config.redirects = [...redirects, ...config.redirects.filter((rule) => !managedSources.has(rule.source))];
 fs.writeFileSync(configPath, `${JSON.stringify(config, null, 2)}\n`);
 console.log(
-  `[redirects] synchronized ${explicit.length} canonical legacy redirects + ${redirects.length - explicit.length} bare twins`,
+  `[redirects] synchronized ${explicit.length} canonical legacy redirects + ${twins.length} bare twins + ${enTwins.length} /en/ twins`,
 );

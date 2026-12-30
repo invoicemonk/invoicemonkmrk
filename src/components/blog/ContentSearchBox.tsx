@@ -7,7 +7,7 @@ import {
   getPostIntent,
   intentConfig 
 } from '@/data/contentIntents';
-import { blogPosts } from '@/data/blogPosts';
+import { getPublishablePosts } from '@/data/blogPosts';
 import { Search, FileText, ArrowRight } from 'lucide-react';
 
 interface ContentSearchBoxProps {
@@ -34,7 +34,7 @@ export function ContentSearchBox({
     
     // Also do basic title/excerpt search
     const lowerQuery = query.toLowerCase();
-    const titleMatches = blogPosts
+    const titleMatches = getPublishablePosts()
       .filter(post => 
         post.title.toLowerCase().includes(lowerQuery) ||
         post.excerpt.toLowerCase().includes(lowerQuery)
@@ -93,7 +93,7 @@ export function ContentSearchBox({
             </p>
             <div className="space-y-1">
               {searchResults.map(slug => {
-                const post = blogPosts.find(p => p.slug === slug);
+                const post = getPublishablePosts().find(p => p.slug === slug);
                 if (!post) return null;
                 
                 const intent = getPostIntent(slug);

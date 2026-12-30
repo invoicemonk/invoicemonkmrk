@@ -5,9 +5,13 @@ export default function FreshBooksAlternatives() {
     <LLMComparisonPage
       slug="freshbooks-alternatives"
       seo={{
-        title: 'Best FreshBooks Alternatives in 2026 (Ranked and Compared)',
+        // Phase 4: this page carried 32,745 impressions / 1 click. The old title
+        // ("… (Ranked and Compared)") was one of four near-identical titles in
+        // this cluster and the 169-char description put its only payoff clause
+        // past Google's ~155-char cut. Lead with the pain point and a number.
+        title: 'FreshBooks Alternatives in 2026: 5 Tools, From $15/mo',
         description:
-          'FreshBooks alternatives compared on price, client limits, multi-currency and e-invoicing compliance, with a clear "best for" label and a direct recommendation.',
+          'FreshBooks Lite caps billable clients. Compare Invoicemonk, Zoho Books, QuickBooks and Wave on price, client limits, multi-currency and compliance.',
       }}
       breadcrumbLabel="FreshBooks alternatives"
       lastUpdated="Last updated August 2026"
